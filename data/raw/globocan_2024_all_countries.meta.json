@@ -1,0 +1,27 @@
+{
+ "source_name": "IARC Global Cancer Observatory, Cancer Today (GLOBOCAN)",
+ "source_page": "https://gco.iarc.who.int/today",
+ "api_root": "https://canapi.iarc.who.int/api/globocan/v3",
+ "database_year": 2024,
+ "flags": {
+  "group_CRC": 1,
+  "include_nmsc": 1,
+  "include_nmsc_other": 0
+ },
+ "measure": "incidence; ASR standardised to the World standard population",
+ "requests": [
+  "https://canapi.iarc.who.int/api/globocan/v3/2024/meta/populations/all/",
+  "https://canapi.iarc.who.int/api/globocan/v3/2024/meta/cancers/all/",
+  "https://canapi.iarc.who.int/api/globocan/v3/2024/meta/method/all/",
+  "https://canapi.iarc.who.int/api/globocan/v3/2024/data/rate/0/0_1_2/all/all/?group_CRC=1&include_nmsc=1&include_nmsc_other=0"
+ ],
+ "n_populations": 186,
+ "n_cancer_codes": 38,
+ "method_incidence_note": "Methods 1, 2a and 2b rest on observed incidence data for the country; 3a-3c convert mortality estimates, 4 rescales, and 5 borrows rates from neighbouring countries.",
+ "downloaded_utc": "2026-12-07T11:10:22+00:00",
+ "raw_file": "globocan_2024_all_countries.json",
+ "raw_sha256": "1cc605cb9470a81a27f8cf78fabefd4586fd2d7c1591c6508d136b003fe2b8a0",
+ "processed_file": "data/processed/globocan_asr_by_country.csv",
+ "processed_sha256": "f402602e563fae68da5d6a0f8b72d92ba79b3943adfe50666ee85864af922d39",
+ "citation": "Ferlay J, Ervik M, Lam F, et al. Global Cancer Observatory: Cancer Today. Lyon, France: International Agency for Research on Cancer. https://gco.iarc.who.int/today (accessed 2026-12-07)."
+}

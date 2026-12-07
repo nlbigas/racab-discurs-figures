@@ -1,0 +1,1212 @@
+country,cancer,asr_world_per_100k|male,asr_world_per_100k|female,ratio
+Albania,Bladder,14.06,4.21,3.339667458432304
+Albania,"Brain, central nervous system",7.6,5.25,1.4476190476190476
+Albania,Colorectum,25.27,14.91,1.6948356807511737
+Albania,Pancreas,6.29,4.46,1.4103139013452914
+Albania,Stomach,8.29,3.83,2.164490861618799
+Albania,"Trachea, bronchus and lung",44.54,15.29,2.9130150425114456
+Algeria,Bladder,13.64,2.12,6.433962264150943
+Algeria,"Brain, central nervous system",5.07,4.12,1.2305825242718447
+Algeria,Colorectum,21.1,18.08,1.1670353982300887
+Algeria,Gallbladder,1.54,3.06,0.5032679738562091
+Algeria,Hodgkin lymphoma,2.44,2.52,0.9682539682539683
+Algeria,Kidney,2.22,1.85,1.2
+Algeria,Leukaemia,4.0,3.18,1.2578616352201257
+Algeria,"Lip, oral cavity",1.14,0.66,1.727272727272727
+Algeria,Liver and intrahepatic bile ducts,2.02,1.51,1.3377483443708609
+Algeria,Melanoma of skin,0.82,0.69,1.1884057971014492
+Algeria,Multiple myeloma,1.99,1.88,1.0585106382978724
+Algeria,Nasopharynx,4.75,2.12,2.240566037735849
+Algeria,Non-Hodgkin lymphoma,5.83,4.12,1.4150485436893203
+Algeria,Oesophagus,0.97,0.86,1.127906976744186
+Algeria,Pancreas,3.72,2.78,1.3381294964028778
+Algeria,Stomach,7.78,5.58,1.3942652329749103
+Algeria,Thyroid,2.39,12.18,0.1962233169129721
+Algeria,"Trachea, bronchus and lung",20.69,3.43,6.032069970845481
+Angola,Bladder,1.52,1.92,0.7916666666666667
+Angola,"Brain, central nervous system",2.56,1.2,2.1333333333333333
+Angola,Colorectum,7.19,3.23,2.2260061919504643
+Angola,Kaposi sarcoma,5.49,1.63,3.368098159509203
+Angola,Kidney,2.19,1.19,1.8403361344537816
+Angola,Leukaemia,3.68,2.7,1.362962962962963
+Angola,"Lip, oral cavity",5.27,1.25,4.215999999999999
+Angola,Liver and intrahepatic bile ducts,5.16,2.69,1.9182156133828998
+Angola,Non-Hodgkin lymphoma,3.65,2.58,1.4147286821705425
+Angola,Oesophagus,5.95,1.66,3.5843373493975905
+Angola,Pancreas,2.51,1.57,1.5987261146496814
+Angola,Stomach,4.48,2.57,1.7431906614785995
+Angola,"Trachea, bronchus and lung",7.02,3.07,2.2866449511400653
+Argentina,Bladder,9.29,1.95,4.764102564102564
+Argentina,"Brain, central nervous system",4.27,3.26,1.3098159509202454
+Argentina,Colorectum,28.22,20.53,1.3745737944471503
+Argentina,Gallbladder,1.61,1.74,0.9252873563218391
+Argentina,Hodgkin lymphoma,1.53,1.06,1.4433962264150944
+Argentina,Kaposi sarcoma,4.15,0.55,7.545454545454546
+Argentina,Kidney,13.93,4.68,2.9764957264957266
+Argentina,Larynx,3.34,0.57,5.859649122807018
+Argentina,Leukaemia,7.38,5.02,1.4701195219123506
+Argentina,"Lip, oral cavity",2.94,1.49,1.9731543624161074
+Argentina,Liver and intrahepatic bile ducts,5.3,2.3,2.3043478260869565
+Argentina,Melanoma of skin,2.39,2.81,0.8505338078291815
+Argentina,Mesothelioma,0.7,0.3,2.3333333333333335
+Argentina,Multiple myeloma,1.93,1.06,1.820754716981132
+Argentina,Non-Hodgkin lymphoma,8.98,5.71,1.5726795096322244
+Argentina,Oesophagus,4.8,2.02,2.376237623762376
+Argentina,Pancreas,8.33,6.48,1.2854938271604937
+Argentina,Salivary glands,0.83,0.54,1.5370370370370368
+Argentina,Stomach,8.93,3.53,2.5297450424929178
+Argentina,Thyroid,2.19,12.43,0.17618664521319388
+Argentina,"Trachea, bronchus and lung",27.15,12.5,2.1719999999999997
+Australia,Bladder,14.98,3.99,3.754385964912281
+Australia,"Brain, central nervous system",6.8,4.46,1.5246636771300448
+Australia,Colorectum,38.04,32.43,1.1729879740980573
+Australia,Gallbladder,0.51,0.91,0.5604395604395604
+Australia,Hodgkin lymphoma,2.96,2.18,1.3577981651376145
+Australia,Kidney,12.83,6.16,2.082792207792208
+Australia,Leukaemia,14.12,8.81,1.6027241770715095
+Australia,"Lip, oral cavity",8.27,3.52,2.349431818181818
+Australia,Liver and intrahepatic bile ducts,8.47,3.49,2.4269340974212037
+Australia,Melanoma of skin,46.59,31.42,1.4828134945894336
+Australia,Mesothelioma,1.92,0.61,3.1475409836065573
+Australia,Multiple myeloma,5.42,3.37,1.6083086053412463
+Australia,Non-Hodgkin lymphoma,15.81,11.0,1.4372727272727273
+Australia,Oesophagus,4.78,1.45,3.2965517241379314
+Australia,Oropharynx,3.68,0.62,5.935483870967742
+Australia,Pancreas,8.16,6.97,1.1707317073170733
+Australia,Salivary glands,0.91,0.71,1.2816901408450705
+Australia,Stomach,6.91,3.35,2.062686567164179
+Australia,Thyroid,5.1,14.28,0.35714285714285715
+Australia,"Trachea, bronchus and lung",26.76,21.63,1.2371705963938975
+Austria,Bladder,12.0,2.64,4.545454545454545
+Austria,"Brain, central nervous system",5.6,3.52,1.5909090909090908
+Austria,Colorectum,22.99,15.52,1.4813144329896906
+Austria,Kidney,10.36,4.07,2.545454545454545
+Austria,Leukaemia,8.5,5.41,1.5711645101663585
+Austria,"Lip, oral cavity",4.8,1.74,2.758620689655172
+Austria,Liver and intrahepatic bile ducts,7.28,2.34,3.1111111111111116
+Austria,Melanoma of skin,13.11,10.25,1.2790243902439025
+Austria,Multiple myeloma,2.87,1.63,1.7607361963190187
+Austria,Non-Hodgkin lymphoma,18.08,8.64,2.092592592592592
+Austria,Oesophagus,3.67,0.88,4.170454545454545
+Austria,Oropharynx,3.28,1.03,3.1844660194174756
+Austria,Pancreas,10.2,6.61,1.5431164901664143
+Austria,Stomach,6.45,3.4,1.897058823529412
+Austria,Thyroid,3.46,8.32,0.4158653846153846
+Austria,"Trachea, bronchus and lung",27.57,20.88,1.3204022988505748
+Belarus,Bladder,16.14,2.43,6.6419753086419755
+Belarus,"Brain, central nervous system",5.39,4.85,1.111340206185567
+Belarus,Colorectum,42.36,25.79,1.6424970918960837
+Belarus,Hodgkin lymphoma,2.42,2.45,0.9877551020408162
+Belarus,Kidney,22.96,9.56,2.401673640167364
+Belarus,Leukaemia,10.61,6.54,1.6223241590214066
+Belarus,"Lip, oral cavity",11.28,1.43,7.888111888111888
+Belarus,Liver and intrahepatic bile ducts,5.75,1.59,3.6163522012578615
+Belarus,Melanoma of skin,7.71,7.45,1.0348993288590604
+Belarus,Multiple myeloma,2.42,1.79,1.3519553072625698
+Belarus,Non-Hodgkin lymphoma,7.84,5.71,1.3730297723292468
+Belarus,Pancreas,10.67,4.62,2.3095238095238093
+Belarus,Stomach,25.03,8.74,2.8638443935926774
+Belarus,Thyroid,4.18,15.52,0.2693298969072165
+Belarus,"Trachea, bronchus and lung",58.95,6.8,8.669117647058824
+Belgium,Bladder,23.02,5.5,4.1854545454545455
+Belgium,"Brain, central nervous system",5.84,3.98,1.4673366834170853
+Belgium,Colorectum,28.85,22.44,1.285650623885918
+Belgium,Hodgkin lymphoma,3.1,2.57,1.2062256809338523
+Belgium,Kidney,11.17,4.78,2.3368200836820083
+Belgium,Leukaemia,11.02,7.77,1.4182754182754183
+Belgium,"Lip, oral cavity",5.66,2.5,2.2640000000000002
+Belgium,Liver and intrahepatic bile ducts,7.22,3.0,2.4066666666666667
+Belgium,Melanoma of skin,18.04,24.76,0.7285945072697899
+Belgium,Multiple myeloma,4.26,3.17,1.3438485804416402
+Belgium,Non-Hodgkin lymphoma,12.51,8.81,1.419977298524404
+Belgium,Oesophagus,6.55,2.04,3.21078431372549
+Belgium,Oropharynx,3.14,1.09,2.8807339449541285
+Belgium,Pancreas,8.78,7.02,1.2507122507122508
+Belgium,Stomach,6.67,3.13,2.1309904153354635
+Belgium,Thyroid,3.07,9.66,0.3178053830227743
+Belgium,"Trachea, bronchus and lung",39.89,27.11,1.4714127628181484
+Benin,Colorectum,8.68,6.75,1.285925925925926
+Benin,Leukaemia,2.93,2.53,1.1581027667984192
+Benin,Liver and intrahepatic bile ducts,9.17,4.15,2.209638554216867
+Benin,Oesophagus,3.48,3.1,1.1225806451612903
+Benin,Stomach,5.97,2.99,1.9966555183946486
+Bosnia Herzegovina,Bladder,15.42,4.67,3.3019271948608138
+Bosnia Herzegovina,"Brain, central nervous system",7.64,5.84,1.3082191780821917
+Bosnia Herzegovina,Colorectum,40.8,22.29,1.8304172274562585
+Bosnia Herzegovina,Kidney,6.76,2.85,2.3719298245614033
+Bosnia Herzegovina,Leukaemia,7.9,4.46,1.7713004484304933
+Bosnia Herzegovina,Liver and intrahepatic bile ducts,8.95,4.39,2.0387243735763096
+Bosnia Herzegovina,Melanoma of skin,5.38,4.19,1.2840095465393793
+Bosnia Herzegovina,Non-Hodgkin lymphoma,7.55,4.7,1.606382978723404
+Bosnia Herzegovina,Pancreas,9.63,5.83,1.6518010291595198
+Bosnia Herzegovina,Stomach,13.93,5.66,2.4611307420494697
+Bosnia Herzegovina,"Trachea, bronchus and lung",57.4,14.44,3.9750692520775623
+Brazil,Bladder,6.71,2.38,2.819327731092437
+Brazil,"Brain, central nervous system",5.44,4.25,1.28
+Brazil,Colorectum,24.02,19.85,1.2100755667506295
+Brazil,Gallbladder,0.55,0.98,0.5612244897959184
+Brazil,Hodgkin lymphoma,1.44,1.19,1.2100840336134453
+Brazil,Hypopharynx,1.08,0.07,15.428571428571429
+Brazil,Kidney,5.18,3.16,1.6392405063291138
+Brazil,Larynx,5.59,0.89,6.280898876404494
+Brazil,Leukaemia,5.64,4.41,1.2789115646258502
+Brazil,"Lip, oral cavity",6.13,1.88,3.2606382978723407
+Brazil,Liver and intrahepatic bile ducts,6.07,3.6,1.6861111111111111
+Brazil,Melanoma of skin,3.29,2.78,1.1834532374100721
+Brazil,Multiple myeloma,2.44,1.92,1.2708333333333333
+Brazil,Nasopharynx,0.56,0.25,2.24
+Brazil,Non-Hodgkin lymphoma,5.48,3.65,1.5013698630136987
+Brazil,Oesophagus,6.85,1.52,4.50657894736842
+Brazil,Oropharynx,3.91,1.01,3.871287128712871
+Brazil,Pancreas,5.31,4.47,1.1879194630872483
+Brazil,Salivary glands,0.71,0.4,1.775
+Brazil,Stomach,12.24,6.52,1.8773006134969328
+Brazil,Thyroid,3.56,14.59,0.24400274160383825
+Brazil,"Trachea, bronchus and lung",17.59,10.94,1.6078610603290677
+Bulgaria,Bladder,17.46,5.08,3.437007874015748
+Bulgaria,"Brain, central nervous system",8.09,5.95,1.3596638655462183
+Bulgaria,Colorectum,34.64,20.89,1.6582096696984203
+Bulgaria,Kidney,8.14,3.99,2.0401002506265664
+Bulgaria,Leukaemia,6.78,4.31,1.5730858468677495
+Bulgaria,"Lip, oral cavity",4.66,1.36,3.426470588235294
+Bulgaria,Liver and intrahepatic bile ducts,6.83,2.62,2.6068702290076335
+Bulgaria,Melanoma of skin,3.77,3.19,1.1818181818181819
+Bulgaria,Multiple myeloma,1.52,1.38,1.1014492753623188
+Bulgaria,Non-Hodgkin lymphoma,4.43,2.82,1.5709219858156027
+Bulgaria,Pancreas,10.98,6.66,1.6486486486486487
+Bulgaria,Stomach,12.27,5.62,2.183274021352313
+Bulgaria,"Trachea, bronchus and lung",44.08,12.2,3.6131147540983606
+Canada,Bladder,21.65,5.33,4.061913696060037
+Canada,"Brain, central nervous system",6.36,4.67,1.3618843683083512
+Canada,Colorectum,34.15,24.6,1.388211382113821
+Canada,Gallbladder,0.49,0.83,0.5903614457831325
+Canada,Hodgkin lymphoma,2.61,2.1,1.2428571428571427
+Canada,Kidney,16.08,7.05,2.280851063829787
+Canada,Larynx,2.71,0.44,6.159090909090909
+Canada,Leukaemia,13.4,8.42,1.5914489311163895
+Canada,"Lip, oral cavity",5.9,3.19,1.8495297805642634
+Canada,Liver and intrahepatic bile ducts,8.57,3.02,2.837748344370861
+Canada,Melanoma of skin,15.9,13.79,1.1530094271211024
+Canada,Mesothelioma,1.2,0.28,4.285714285714286
+Canada,Multiple myeloma,4.64,3.01,1.541528239202658
+Canada,Nasopharynx,0.8,0.33,2.4242424242424243
+Canada,Non-Hodgkin lymphoma,15.8,10.83,1.4589104339796861
+Canada,Oesophagus,4.83,1.24,3.8951612903225805
+Canada,Oropharynx,3.53,0.63,5.603174603174603
+Canada,Pancreas,8.93,5.81,1.5370051635111877
+Canada,Salivary glands,0.99,0.76,1.3026315789473684
+Canada,Stomach,6.57,2.82,2.3297872340425534
+Canada,Thyroid,8.45,19.21,0.43987506507027585
+Canada,"Trachea, bronchus and lung",30.67,31.14,0.9849068721901092
+Chad,Bladder,8.77,4.39,1.997722095671982
+Chad,Colorectum,5.82,3.02,1.9271523178807948
+Chad,Leukaemia,2.14,1.85,1.1567567567567567
+Chad,"Lip, oral cavity",2.16,2.53,0.8537549407114625
+Chad,Liver and intrahepatic bile ducts,28.37,14.11,2.0106307583274274
+Chad,Non-Hodgkin lymphoma,5.79,3.62,1.5994475138121547
+Chad,Oesophagus,2.76,2.53,1.0909090909090908
+Chad,Pancreas,5.7,2.76,2.065217391304348
+Chad,Stomach,5.37,4.17,1.2877697841726619
+China,Bladder,5.91,1.31,4.511450381679389
+China,"Brain, central nervous system",4.17,4.39,0.9498861047835991
+China,Colorectum,25.84,15.79,1.6364787840405322
+China,Gallbladder,0.96,1.33,0.7218045112781954
+China,Hodgkin lymphoma,0.29,0.23,1.2608695652173911
+China,Hypopharynx,0.74,0.04,18.5
+China,Kaposi sarcoma,0.02,0.01,2.0
+China,Kidney,4.39,2.27,1.933920704845815
+China,Larynx,2.09,0.15,13.933333333333334
+China,Leukaemia,5.37,3.99,1.3458646616541352
+China,"Lip, oral cavity",2.09,1.02,2.049019607843137
+China,Liver and intrahepatic bile ducts,21.15,6.61,3.199697428139183
+China,Melanoma of skin,0.34,0.34,1.0
+China,Mesothelioma,0.12,0.09,1.3333333333333333
+China,Multiple myeloma,1.49,1.14,1.3070175438596492
+China,Nasopharynx,3.23,1.26,2.5634920634920633
+China,Non-Hodgkin lymphoma,4.17,3.12,1.3365384615384615
+China,Oesophagus,11.16,3.01,3.7076411960132893
+China,Oropharynx,0.55,0.13,4.230769230769231
+China,Pancreas,5.14,3.53,1.4560906515580736
+China,Salivary glands,0.54,0.41,1.3170731707317074
+China,Stomach,17.52,7.42,2.361185983827493
+China,Thyroid,16.47,45.33,0.3633355393778954
+China,"Trachea, bronchus and lung",52.6,34.12,1.541617819460727
+Colombia,Bladder,4.83,1.27,3.8031496062992125
+Colombia,"Brain, central nervous system",3.86,2.8,1.3785714285714286
+Colombia,Colorectum,16.7,15.34,1.0886571056062582
+Colombia,Gallbladder,0.62,1.4,0.4428571428571429
+Colombia,Hodgkin lymphoma,1.59,1.06,1.5
+Colombia,Kidney,4.87,2.88,1.6909722222222223
+Colombia,Larynx,2.44,0.37,6.594594594594595
+Colombia,Leukaemia,7.61,6.42,1.1853582554517135
+Colombia,"Lip, oral cavity",1.61,1.58,1.018987341772152
+Colombia,Liver and intrahepatic bile ducts,4.17,3.35,1.244776119402985
+Colombia,Melanoma of skin,2.48,2.35,1.0553191489361702
+Colombia,Multiple myeloma,2.9,1.8,1.611111111111111
+Colombia,Non-Hodgkin lymphoma,7.05,4.75,1.4842105263157894
+Colombia,Oesophagus,2.1,0.77,2.7272727272727275
+Colombia,Oropharynx,1.28,0.39,3.282051282051282
+Colombia,Pancreas,4.12,3.52,1.1704545454545454
+Colombia,Salivary glands,0.88,0.51,1.7254901960784315
+Colombia,Stomach,17.37,9.14,1.900437636761488
+Colombia,Thyroid,4.49,20.78,0.21607314725697785
+Colombia,"Trachea, bronchus and lung",12.25,6.91,1.772793053545586
+"Congo, Republic of",Colorectum,11.41,6.05,1.8859504132231406
+"Congo, Republic of",Liver and intrahepatic bile ducts,12.24,5.43,2.25414364640884
+Costa Rica,Colorectum,16.04,15.2,1.055263157894737
+Costa Rica,Leukaemia,7.6,5.09,1.493123772102161
+Costa Rica,Liver and intrahepatic bile ducts,6.9,4.1,1.6829268292682928
+Costa Rica,Non-Hodgkin lymphoma,7.17,4.62,1.551948051948052
+Costa Rica,Pancreas,4.32,3.51,1.2307692307692308
+Costa Rica,Stomach,18.59,8.89,2.09111361079865
+Costa Rica,Thyroid,4.0,22.78,0.17559262510974538
+Costa Rica,"Trachea, bronchus and lung",9.13,3.99,2.2882205513784464
+Croatia,Bladder,22.44,6.23,3.6019261637239164
+Croatia,"Brain, central nervous system",8.12,4.55,1.7846153846153845
+Croatia,Colorectum,52.41,30.0,1.7469999999999999
+Croatia,Kidney,16.52,7.41,2.2294197031039134
+Croatia,Leukaemia,10.18,6.93,1.468975468975469
+Croatia,Liver and intrahepatic bile ducts,8.74,2.79,3.132616487455197
+Croatia,Melanoma of skin,16.09,12.3,1.308130081300813
+Croatia,Multiple myeloma,4.58,3.12,1.4679487179487178
+Croatia,Non-Hodgkin lymphoma,11.12,7.48,1.4866310160427805
+Croatia,Pancreas,10.3,6.74,1.5281899109792285
+Croatia,Stomach,12.81,6.19,2.0694668820678515
+Croatia,Thyroid,6.89,25.38,0.2714736012608353
+Croatia,"Trachea, bronchus and lung",50.94,24.19,2.1058288548987183
+Cyprus,Colorectum,29.07,16.78,1.732419547079857
+Cyprus,Non-Hodgkin lymphoma,14.1,9.56,1.4748953974895396
+Cyprus,Thyroid,13.47,56.47,0.2385337347264034
+Cyprus,"Trachea, bronchus and lung",38.87,12.49,3.11208967173739
+Czechia,Bladder,19.86,5.89,3.371816638370119
+Czechia,"Brain, central nervous system",5.69,3.98,1.4296482412060303
+Czechia,Colorectum,38.6,23.01,1.6775315080399826
+Czechia,Gallbladder,0.81,1.33,0.6090225563909775
+Czechia,Hodgkin lymphoma,2.39,1.91,1.2513089005235603
+Czechia,Kidney,18.89,8.92,2.117713004484305
+Czechia,Leukaemia,8.76,5.23,1.6749521988527722
+Czechia,"Lip, oral cavity",6.19,2.24,2.763392857142857
+Czechia,Liver and intrahepatic bile ducts,5.87,2.48,2.366935483870968
+Czechia,Melanoma of skin,15.42,14.26,1.0813464235624124
+Czechia,Multiple myeloma,2.78,2.16,1.2870370370370368
+Czechia,Non-Hodgkin lymphoma,9.58,7.36,1.3016304347826086
+Czechia,Oesophagus,5.33,0.88,6.056818181818182
+Czechia,Oropharynx,4.75,1.63,2.914110429447853
+Czechia,Pancreas,11.39,8.5,1.34
+Czechia,Stomach,6.73,3.39,1.985250737463127
+Czechia,Thyroid,3.48,13.21,0.2634367903103709
+Czechia,"Trachea, bronchus and lung",31.81,18.22,1.7458836443468717
+Denmark,Bladder,24.81,7.81,3.176696542893726
+Denmark,"Brain, central nervous system",6.91,4.76,1.4516806722689077
+Denmark,Colorectum,32.33,28.01,1.1542306319171722
+Denmark,Kidney,13.06,5.33,2.4502814258911823
+Denmark,Leukaemia,11.18,7.53,1.4847277556440903
+Denmark,"Lip, oral cavity",5.74,2.79,2.057347670250896
+Denmark,Liver and intrahepatic bile ducts,5.82,2.37,2.4556962025316458
+Denmark,Melanoma of skin,25.09,30.82,0.8140817650876054
+Denmark,Multiple myeloma,5.23,3.61,1.4487534626038783
+Denmark,Non-Hodgkin lymphoma,14.87,9.69,1.5345717234262126
+Denmark,Oesophagus,5.97,1.83,3.262295081967213
+Denmark,Oropharynx,6.24,2.09,2.9856459330143545
+Denmark,Pancreas,9.66,8.4,1.15
+Denmark,Stomach,7.1,3.39,2.094395280235988
+Denmark,Thyroid,5.41,10.83,0.4995383194829178
+Denmark,"Trachea, bronchus and lung",32.68,36.01,0.9075256873090809
+Egypt,Bladder,19.0,5.06,3.7549407114624507
+Egypt,"Brain, central nervous system",4.88,3.78,1.291005291005291
+Egypt,Colorectum,6.62,6.12,1.0816993464052287
+Egypt,Hodgkin lymphoma,2.14,1.11,1.9279279279279278
+Egypt,Hypopharynx,0.53,0.51,1.0392156862745099
+Egypt,Kidney,2.37,1.46,1.6232876712328768
+Egypt,Larynx,2.65,0.23,11.521739130434781
+Egypt,Leukaemia,5.3,4.54,1.1674008810572687
+Egypt,"Lip, oral cavity",2.11,1.32,1.5984848484848484
+Egypt,Liver and intrahepatic bile ducts,38.42,11.13,3.4519317160826595
+Egypt,Melanoma of skin,0.27,0.35,0.7714285714285716
+Egypt,Multiple myeloma,1.27,0.77,1.6493506493506493
+Egypt,Nasopharynx,0.75,0.27,2.7777777777777777
+Egypt,Non-Hodgkin lymphoma,12.89,10.17,1.2674532940019667
+Egypt,Oesophagus,1.65,0.96,1.71875
+Egypt,Pancreas,4.67,2.38,1.96218487394958
+Egypt,Salivary glands,0.39,0.37,1.0540540540540542
+Egypt,Stomach,2.94,2.34,1.2564102564102564
+Egypt,Thyroid,1.47,3.74,0.39304812834224595
+Egypt,"Trachea, bronchus and lung",11.45,3.9,2.9358974358974357
+Estonia,Colorectum,41.37,26.56,1.557605421686747
+Estonia,Kidney,15.2,7.34,2.0708446866485013
+Estonia,Leukaemia,11.35,6.47,1.7542503863987635
+Estonia,Melanoma of skin,10.92,11.07,0.9864498644986449
+Estonia,Non-Hodgkin lymphoma,10.47,7.14,1.4663865546218489
+Estonia,Pancreas,10.18,7.17,1.4198047419804742
+Estonia,Stomach,17.37,9.13,1.9025191675794084
+Estonia,"Trachea, bronchus and lung",42.51,12.38,3.433764135702746
+Ethiopia,Bladder,3.43,1.32,2.5984848484848486
+Ethiopia,"Brain, central nervous system",1.33,1.65,0.8060606060606061
+Ethiopia,Colorectum,9.82,9.27,1.0593311758360302
+Ethiopia,Kidney,1.9,1.39,1.3669064748201438
+Ethiopia,Leukaemia,2.49,2.3,1.082608695652174
+Ethiopia,"Lip, oral cavity",1.22,0.91,1.3406593406593406
+Ethiopia,Liver and intrahepatic bile ducts,3.7,2.52,1.4682539682539684
+Ethiopia,Melanoma of skin,0.57,0.59,0.9661016949152542
+Ethiopia,Nasopharynx,1.76,0.82,2.1463414634146343
+Ethiopia,Non-Hodgkin lymphoma,2.38,1.66,1.4337349397590362
+Ethiopia,Oesophagus,2.05,3.0,0.6833333333333332
+Ethiopia,Pancreas,1.67,1.1,1.518181818181818
+Ethiopia,Salivary glands,0.54,0.54,1.0
+Ethiopia,Stomach,2.99,3.16,0.9462025316455697
+Ethiopia,Thyroid,1.89,4.49,0.420935412026726
+Ethiopia,"Trachea, bronchus and lung",3.23,3.02,1.0695364238410596
+Finland,Bladder,13.12,2.93,4.477815699658702
+Finland,"Brain, central nervous system",5.81,3.67,1.5831062670299727
+Finland,Colorectum,33.85,24.23,1.397028477094511
+Finland,Kidney,10.33,5.09,2.029469548133595
+Finland,Leukaemia,8.16,5.34,1.5280898876404494
+Finland,"Lip, oral cavity",4.62,2.33,1.982832618025751
+Finland,Liver and intrahepatic bile ducts,5.97,2.21,2.701357466063348
+Finland,Melanoma of skin,17.51,17.34,1.0098039215686276
+Finland,Multiple myeloma,3.34,2.26,1.4778761061946903
+Finland,Non-Hodgkin lymphoma,13.73,8.92,1.539237668161435
+Finland,Oesophagus,4.36,1.14,3.8245614035087727
+Finland,Pancreas,9.43,7.44,1.2674731182795698
+Finland,Stomach,5.72,3.14,1.8216560509554138
+Finland,Thyroid,3.56,10.06,0.3538767395626242
+Finland,"Trachea, bronchus and lung",22.26,13.83,1.6095444685466378
+France (metropolitan),Bladder,15.94,3.11,5.12540192926045
+France (metropolitan),"Brain, central nervous system",6.79,4.15,1.6361445783132529
+France (metropolitan),Colorectum,35.15,24.62,1.42770105605199
+France (metropolitan),Gallbladder,0.28,0.41,0.6829268292682927
+France (metropolitan),Hodgkin lymphoma,2.52,2.34,1.076923076923077
+France (metropolitan),Hypopharynx,4.01,0.46,8.717391304347824
+France (metropolitan),Kidney,16.13,5.45,2.9596330275229357
+France (metropolitan),Larynx,4.81,0.62,7.758064516129032
+France (metropolitan),Leukaemia,11.71,7.8,1.5012820512820515
+France (metropolitan),"Lip, oral cavity",6.77,2.9,2.3344827586206898
+France (metropolitan),Liver and intrahepatic bile ducts,11.14,3.15,3.536507936507937
+France (metropolitan),Melanoma of skin,12.89,13.91,0.9266714593817398
+France (metropolitan),Mesothelioma,1.22,0.33,3.696969696969697
+France (metropolitan),Multiple myeloma,4.08,2.48,1.6451612903225807
+France (metropolitan),Nasopharynx,0.57,0.37,1.5405405405405403
+France (metropolitan),Non-Hodgkin lymphoma,12.6,8.04,1.5671641791044777
+France (metropolitan),Oesophagus,5.52,1.47,3.7551020408163263
+France (metropolitan),Oropharynx,6.38,1.53,4.169934640522876
+France (metropolitan),Pancreas,10.29,7.65,1.3450980392156862
+France (metropolitan),Salivary glands,0.74,0.59,1.2542372881355932
+France (metropolitan),Stomach,5.95,3.14,1.894904458598726
+France (metropolitan),Thyroid,5.81,15.54,0.3738738738738739
+France (metropolitan),"Trachea, bronchus and lung",42.94,21.32,2.0140712945590993
+"France, La Réunion",Colorectum,31.8,22.85,1.3916849015317285
+"France, Martinique",Colorectum,29.42,22.73,1.2943246810382754
+Germany,Bladder,17.47,5.31,3.2900188323917137
+Germany,"Brain, central nervous system",6.07,4.1,1.480487804878049
+Germany,Colorectum,31.96,23.53,1.3582660433489162
+Germany,Gallbladder,0.4,0.68,0.5882352941176471
+Germany,Hodgkin lymphoma,2.99,1.91,1.5654450261780106
+Germany,Hypopharynx,1.78,0.35,5.085714285714286
+Germany,Kidney,10.42,5.62,1.8540925266903914
+Germany,Larynx,2.64,0.6,4.4
+Germany,Leukaemia,9.05,5.5,1.6454545454545455
+Germany,"Lip, oral cavity",4.63,2.34,1.9786324786324787
+Germany,Liver and intrahepatic bile ducts,6.62,2.56,2.5859375
+Germany,Melanoma of skin,15.25,15.31,0.9960809928151535
+Germany,Mesothelioma,0.9,0.28,3.214285714285714
+Germany,Multiple myeloma,3.57,2.53,1.4110671936758894
+Germany,Nasopharynx,0.41,0.15,2.7333333333333334
+Germany,Non-Hodgkin lymphoma,11.77,7.4,1.5905405405405404
+Germany,Oesophagus,5.93,1.51,3.9271523178807946
+Germany,Oropharynx,3.08,1.1,2.8
+Germany,Pancreas,10.52,7.77,1.353925353925354
+Germany,Salivary glands,0.64,0.44,1.4545454545454546
+Germany,Stomach,8.54,4.39,1.9453302961275627
+Germany,Thyroid,3.56,10.8,0.3296296296296296
+Germany,"Trachea, bronchus and lung",34.84,23.43,1.4869825010670084
+Guinea,Colorectum,4.27,4.19,1.0190930787589496
+Guinea,Kaposi sarcoma,3.56,3.08,1.155844155844156
+Guinea,Leukaemia,5.34,5.1,1.0470588235294118
+Guinea,Liver and intrahepatic bile ducts,14.55,9.36,1.5544871794871797
+Guinea,Non-Hodgkin lymphoma,2.48,2.22,1.117117117117117
+Guinea,Pancreas,3.37,3.52,0.9573863636363636
+Guinea,Stomach,3.72,3.46,1.0751445086705202
+Honduras,"Brain, central nervous system",6.11,4.39,1.3917995444191347
+Honduras,Colorectum,7.32,5.97,1.2261306532663319
+Honduras,Leukaemia,10.16,7.05,1.4411347517730497
+Honduras,Liver and intrahepatic bile ducts,5.91,3.47,1.7031700288184437
+Honduras,Non-Hodgkin lymphoma,5.51,4.58,1.203056768558952
+Honduras,Pancreas,4.13,2.68,1.5410447761194028
+Honduras,Stomach,12.91,7.53,1.7144754316069057
+Honduras,Thyroid,2.65,13.17,0.2012148823082764
+Honduras,"Trachea, bronchus and lung",10.76,4.87,2.209445585215606
+Iceland,Colorectum,28.65,28.72,0.9975626740947076
+India,Bladder,2.81,0.74,3.7972972972972974
+India,"Brain, central nervous system",2.36,1.66,1.4216867469879517
+India,Colorectum,6.54,4.62,1.4155844155844155
+India,Gallbladder,1.31,2.77,0.4729241877256318
+India,Hodgkin lymphoma,0.85,0.47,1.8085106382978724
+India,Hypopharynx,3.8,1.0,3.8
+India,Kidney,1.61,0.79,2.037974683544304
+India,Larynx,4.22,0.57,7.4035087719298245
+India,Leukaemia,4.13,2.83,1.459363957597173
+India,"Lip, oral cavity",20.56,6.1,3.3704918032786884
+India,Liver and intrahepatic bile ducts,4.04,1.68,2.4047619047619047
+India,Melanoma of skin,0.3,0.25,1.2
+India,Mesothelioma,0.06,0.02,3.0
+India,Multiple myeloma,1.4,0.98,1.4285714285714286
+India,Nasopharynx,1.01,0.44,2.2954545454545454
+India,Non-Hodgkin lymphoma,3.39,2.24,1.513392857142857
+India,Oesophagus,4.94,2.84,1.73943661971831
+India,Oropharynx,2.52,0.48,5.25
+India,Pancreas,1.66,1.1,1.5090909090909088
+India,Salivary glands,0.52,0.37,1.4054054054054055
+India,Stomach,6.17,3.04,2.0296052631578947
+India,Thyroid,1.13,3.15,0.35873015873015873
+India,"Trachea, bronchus and lung",10.92,4.45,2.453932584269663
+"Iran, Islamic Republic of",Bladder,14.62,3.09,4.731391585760518
+"Iran, Islamic Republic of","Brain, central nervous system",6.63,5.11,1.2974559686888454
+"Iran, Islamic Republic of",Colorectum,17.05,13.45,1.267657992565056
+"Iran, Islamic Republic of",Gallbladder,0.47,0.74,0.6351351351351351
+"Iran, Islamic Republic of",Hodgkin lymphoma,1.73,1.18,1.4661016949152543
+"Iran, Islamic Republic of",Kidney,3.79,2.28,1.6622807017543861
+"Iran, Islamic Republic of",Larynx,4.14,0.63,6.571428571428571
+"Iran, Islamic Republic of",Leukaemia,8.73,5.94,1.4696969696969697
+"Iran, Islamic Republic of","Lip, oral cavity",1.6,1.41,1.1347517730496455
+"Iran, Islamic Republic of",Liver and intrahepatic bile ducts,4.15,2.68,1.5485074626865671
+"Iran, Islamic Republic of",Melanoma of skin,0.74,0.65,1.1384615384615384
+"Iran, Islamic Republic of",Multiple myeloma,2.55,1.7,1.5
+"Iran, Islamic Republic of",Nasopharynx,0.67,0.3,2.2333333333333334
+"Iran, Islamic Republic of",Non-Hodgkin lymphoma,5.31,3.45,1.5391304347826085
+"Iran, Islamic Republic of",Oesophagus,5.16,4.18,1.2344497607655505
+"Iran, Islamic Republic of",Pancreas,3.79,2.55,1.4862745098039216
+"Iran, Islamic Republic of",Salivary glands,0.51,0.42,1.2142857142857144
+"Iran, Islamic Republic of",Stomach,18.65,8.84,2.1097285067873304
+"Iran, Islamic Republic of",Thyroid,2.48,9.57,0.25914315569487983
+"Iran, Islamic Republic of","Trachea, bronchus and lung",11.93,5.07,2.353057199211045
+Iraq,Bladder,11.53,3.46,3.332369942196532
+Iraq,"Brain, central nervous system",4.99,4.08,1.2230392156862746
+Iraq,Colorectum,8.15,6.64,1.227409638554217
+Iraq,Hodgkin lymphoma,2.22,1.84,1.2065217391304348
+Iraq,Kidney,3.33,1.9,1.7526315789473685
+Iraq,Larynx,3.62,0.86,4.209302325581396
+Iraq,Leukaemia,7.17,5.45,1.3155963302752294
+Iraq,"Lip, oral cavity",1.06,0.8,1.325
+Iraq,Liver and intrahepatic bile ducts,3.27,2.31,1.4155844155844155
+Iraq,Multiple myeloma,1.82,1.39,1.3093525179856116
+Iraq,Non-Hodgkin lymphoma,5.41,4.51,1.1995565410199558
+Iraq,Oesophagus,1.0,0.71,1.4084507042253522
+Iraq,Pancreas,3.71,2.51,1.4780876494023905
+Iraq,Stomach,4.67,3.2,1.4593749999999999
+Iraq,Thyroid,1.99,5.43,0.3664825046040516
+Iraq,"Trachea, bronchus and lung",17.08,6.28,2.719745222929936
+Ireland,Bladder,14.13,4.84,2.919421487603306
+Ireland,"Brain, central nervous system",7.01,4.59,1.5272331154684096
+Ireland,Colorectum,31.96,23.9,1.3372384937238495
+Ireland,Kidney,11.53,6.36,1.812893081761006
+Ireland,Leukaemia,8.85,5.49,1.612021857923497
+Ireland,Liver and intrahepatic bile ducts,6.62,3.23,2.0495356037151704
+Ireland,Melanoma of skin,16.43,15.92,1.032035175879397
+Ireland,Multiple myeloma,5.19,3.4,1.5264705882352942
+Ireland,Non-Hodgkin lymphoma,12.51,8.57,1.4597432905484247
+Ireland,Oesophagus,7.65,2.88,2.65625
+Ireland,Pancreas,7.29,5.71,1.276707530647986
+Ireland,Stomach,6.75,4.25,1.588235294117647
+Ireland,"Trachea, bronchus and lung",28.5,24.85,1.1468812877263581
+Israel,Bladder,23.21,4.35,5.3356321839080465
+Israel,"Brain, central nervous system",5.75,4.48,1.2834821428571428
+Israel,Colorectum,27.25,20.77,1.3119884448724122
+Israel,Hodgkin lymphoma,3.6,3.06,1.1764705882352942
+Israel,Kidney,10.41,4.6,2.2630434782608697
+Israel,Leukaemia,7.81,5.41,1.44362292051756
+Israel,"Lip, oral cavity",2.76,1.48,1.8648648648648647
+Israel,Liver and intrahepatic bile ducts,3.61,1.8,2.0055555555555555
+Israel,Melanoma of skin,9.32,8.94,1.0425055928411635
+Israel,Multiple myeloma,5.18,3.43,1.510204081632653
+Israel,Non-Hodgkin lymphoma,17.76,13.38,1.3273542600896862
+Israel,Pancreas,8.47,6.02,1.4069767441860468
+Israel,Stomach,6.32,4.41,1.433106575963719
+Israel,Thyroid,5.46,10.98,0.4972677595628415
+Israel,"Trachea, bronchus and lung",30.4,14.97,2.0307281229124916
+Italy,Bladder,31.45,7.88,3.9911167512690353
+Italy,"Brain, central nervous system",6.63,4.26,1.5563380281690142
+Italy,Colorectum,36.73,27.67,1.3274304300686661
+Italy,Gallbladder,0.49,0.71,0.6901408450704225
+Italy,Hodgkin lymphoma,3.69,3.2,1.153125
+Italy,Hypopharynx,0.9,0.16,5.625
+Italy,Kaposi sarcoma,1.32,0.2,6.6
+Italy,Kidney,11.76,6.12,1.9215686274509802
+Italy,Larynx,5.57,0.88,6.329545454545455
+Italy,Leukaemia,9.3,6.1,1.5245901639344264
+Italy,"Lip, oral cavity",4.28,2.32,1.8448275862068968
+Italy,Liver and intrahepatic bile ducts,11.16,3.05,3.659016393442623
+Italy,Melanoma of skin,12.65,12.02,1.0524126455906824
+Italy,Mesothelioma,1.45,0.41,3.5365853658536586
+Italy,Multiple myeloma,4.09,2.65,1.5433962264150944
+Italy,Nasopharynx,0.78,0.4,1.95
+Italy,Non-Hodgkin lymphoma,12.93,8.94,1.4463087248322148
+Italy,Oesophagus,2.36,0.72,3.2777777777777777
+Italy,Oropharynx,1.93,0.61,3.1639344262295084
+Italy,Pancreas,9.89,7.29,1.356652949245542
+Italy,Salivary glands,0.97,0.75,1.2933333333333332
+Italy,Stomach,8.26,5.11,1.6164383561643834
+Italy,Thyroid,7.57,21.49,0.3522568636575152
+Italy,"Trachea, bronchus and lung",33.62,15.47,2.1732385261797025
+Japan,Bladder,17.3,3.69,4.688346883468835
+Japan,"Brain, central nervous system",3.44,2.7,1.274074074074074
+Japan,Colorectum,53.34,32.68,1.6321909424724603
+Japan,Gallbladder,1.66,1.6,1.0374999999999999
+Japan,Hodgkin lymphoma,0.89,0.58,1.5344827586206897
+Japan,Hypopharynx,2.75,0.29,9.482758620689657
+Japan,Kidney,10.19,3.72,2.7392473118279566
+Japan,Larynx,2.73,0.21,13.0
+Japan,Leukaemia,7.81,5.33,1.4652908067542212
+Japan,"Lip, oral cavity",4.7,2.47,1.902834008097166
+Japan,Liver and intrahepatic bile ducts,14.82,4.76,3.1134453781512605
+Japan,Melanoma of skin,0.6,0.58,1.0344827586206897
+Japan,Mesothelioma,0.79,0.15,5.2666666666666675
+Japan,Multiple myeloma,2.05,1.52,1.3486842105263157
+Japan,Nasopharynx,0.5,0.17,2.941176470588235
+Japan,Non-Hodgkin lymphoma,11.3,8.58,1.3170163170163172
+Japan,Oesophagus,12.59,2.39,5.2677824267782425
+Japan,Oropharynx,1.77,0.41,4.317073170731708
+Japan,Pancreas,11.84,8.46,1.3995271867612291
+Japan,Salivary glands,0.83,0.57,1.456140350877193
+Japan,Stomach,48.19,17.6,2.7380681818181816
+Japan,Thyroid,4.34,13.25,0.32754716981132076
+Japan,"Trachea, bronchus and lung",43.5,18.58,2.3412271259418733
+Kenya,Bladder,1.9,0.99,1.9191919191919191
+Kenya,"Brain, central nervous system",1.67,1.74,0.9597701149425287
+Kenya,Colorectum,8.13,8.3,0.9795180722891567
+Kenya,Hodgkin lymphoma,0.59,0.46,1.2826086956521738
+Kenya,Kidney,1.42,1.15,1.2347826086956522
+Kenya,Leukaemia,3.14,3.06,1.0261437908496733
+Kenya,"Lip, oral cavity",2.81,2.92,0.9623287671232877
+Kenya,Liver and intrahepatic bile ducts,2.28,1.92,1.1875
+Kenya,Multiple myeloma,3.12,2.89,1.079584775086505
+Kenya,Nasopharynx,1.88,1.54,1.2207792207792207
+Kenya,Non-Hodgkin lymphoma,2.67,1.95,1.3692307692307693
+Kenya,Oesophagus,10.22,7.33,1.3942701227830834
+Kenya,Pancreas,2.79,3.24,0.861111111111111
+Kenya,Stomach,5.29,3.82,1.3848167539267016
+Kenya,"Trachea, bronchus and lung",4.0,3.01,1.3289036544850499
+"Korea, Republic of",Bladder,8.31,1.54,5.396103896103896
+"Korea, Republic of","Brain, central nervous system",3.31,2.68,1.2350746268656716
+"Korea, Republic of",Colorectum,32.2,19.45,1.6555269922879179
+"Korea, Republic of",Gallbladder,2.62,2.29,1.1441048034934498
+"Korea, Republic of",Hodgkin lymphoma,0.6,0.51,1.1764705882352942
+"Korea, Republic of",Kidney,8.78,3.72,2.3602150537634405
+"Korea, Republic of",Leukaemia,7.12,4.53,1.5717439293598234
+"Korea, Republic of","Lip, oral cavity",2.41,1.18,2.0423728813559325
+"Korea, Republic of",Liver and intrahepatic bile ducts,20.59,5.42,3.7988929889298895
+"Korea, Republic of",Melanoma of skin,0.74,0.77,0.961038961038961
+"Korea, Republic of",Multiple myeloma,1.98,1.57,1.2611464968152866
+"Korea, Republic of",Nasopharynx,0.91,0.24,3.791666666666667
+"Korea, Republic of",Non-Hodgkin lymphoma,8.25,5.8,1.4224137931034484
+"Korea, Republic of",Oesophagus,4.13,0.5,8.26
+"Korea, Republic of",Pancreas,8.41,5.91,1.4230118443316413
+"Korea, Republic of",Salivary glands,0.79,0.67,1.1791044776119404
+"Korea, Republic of",Stomach,33.88,13.84,2.447976878612717
+"Korea, Republic of",Thyroid,16.03,48.71,0.32909053582426606
+"Korea, Republic of","Trachea, bronchus and lung",37.53,16.7,2.247305389221557
+Kuwait,Colorectum,12.39,15.19,0.815668202764977
+Latvia,Bladder,19.69,4.23,4.6548463356974
+Latvia,Colorectum,31.26,18.43,1.6961475854584918
+Latvia,Kidney,20.52,9.41,2.1806588735387886
+Latvia,Leukaemia,8.87,6.74,1.3160237388724034
+Latvia,Non-Hodgkin lymphoma,9.75,5.71,1.7075306479859895
+Latvia,Pancreas,12.43,7.11,1.7482419127988746
+Latvia,Stomach,15.81,7.71,2.050583657587549
+Latvia,"Trachea, bronchus and lung",42.96,9.98,4.304609218436874
+Lebanon,Bladder,38.56,7.21,5.348127600554785
+Lebanon,"Brain, central nervous system",6.31,3.7,1.7054054054054053
+Lebanon,Colorectum,26.17,18.14,1.4426681367144432
+Lebanon,Hodgkin lymphoma,4.71,3.17,1.4858044164037856
+Lebanon,Leukaemia,8.79,6.81,1.2907488986784141
+Lebanon,Multiple myeloma,4.3,2.46,1.7479674796747966
+Lebanon,Non-Hodgkin lymphoma,15.36,10.24,1.5
+Lebanon,Pancreas,5.54,2.97,1.8653198653198653
+Lebanon,Stomach,8.26,4.63,1.7840172786177106
+Lebanon,Thyroid,4.09,8.85,0.46214689265536724
+Lebanon,"Trachea, bronchus and lung",36.27,13.74,2.639737991266376
+Libya,"Brain, central nervous system",5.22,2.97,1.7575757575757573
+Libya,Colorectum,13.84,12.61,1.097541633624108
+Libya,Leukaemia,4.97,4.89,1.016359918200409
+Libya,Liver and intrahepatic bile ducts,5.3,3.75,1.4133333333333333
+Libya,Non-Hodgkin lymphoma,5.66,4.16,1.3605769230769231
+Libya,Pancreas,5.49,2.97,1.8484848484848484
+Libya,Stomach,4.82,2.95,1.6338983050847458
+Libya,"Trachea, bronchus and lung",27.71,3.11,8.909967845659164
+Lithuania,"Brain, central nervous system",8.07,5.24,1.5400763358778626
+Lithuania,Colorectum,29.18,16.98,1.71849234393404
+Lithuania,Kidney,16.45,5.8,2.836206896551724
+Lithuania,Leukaemia,11.92,6.47,1.8423493044822257
+Lithuania,Melanoma of skin,7.1,7.25,0.9793103448275862
+Lithuania,Non-Hodgkin lymphoma,9.19,5.18,1.774131274131274
+Lithuania,Pancreas,10.62,7.0,1.5171428571428571
+Lithuania,Stomach,16.69,7.38,2.261517615176152
+Lithuania,"Trachea, bronchus and lung",43.19,9.13,4.730558598028477
+Malawi,Bladder,7.78,7.27,1.0701513067400277
+Malawi,Colorectum,3.62,4.06,0.8916256157635469
+Malawi,Kaposi sarcoma,21.92,5.81,3.772805507745267
+Malawi,Liver and intrahepatic bile ducts,3.18,3.35,0.9492537313432836
+Malawi,Non-Hodgkin lymphoma,7.18,5.96,1.2046979865771812
+Malawi,Oesophagus,28.63,19.07,1.5013109596224437
+Malawi,Stomach,4.09,3.1,1.3193548387096774
+Malaysia,Bladder,4.88,1.33,3.669172932330827
+Malaysia,"Brain, central nervous system",2.25,2.14,1.0514018691588785
+Malaysia,Colorectum,22.11,17.48,1.2648741418764302
+Malaysia,Kidney,3.91,1.92,2.0364583333333335
+Malaysia,Leukaemia,6.22,4.89,1.2719836400817996
+Malaysia,"Lip, oral cavity",2.16,1.9,1.136842105263158
+Malaysia,Liver and intrahepatic bile ducts,9.31,3.01,3.0930232558139537
+Malaysia,Multiple myeloma,0.81,0.74,1.0945945945945947
+Malaysia,Nasopharynx,7.68,2.95,2.6033898305084744
+Malaysia,Non-Hodgkin lymphoma,6.2,4.24,1.4622641509433962
+Malaysia,Oesophagus,2.1,1.01,2.0792079207920793
+Malaysia,Pancreas,3.9,2.99,1.3043478260869563
+Malaysia,Stomach,6.52,4.52,1.4424778761061947
+Malaysia,Thyroid,1.35,2.91,0.4639175257731959
+Malaysia,"Trachea, bronchus and lung",22.87,8.66,2.640877598152425
+Mali,Bladder,6.66,4.89,1.3619631901840492
+Mali,"Brain, central nervous system",2.12,1.59,1.3333333333333333
+Mali,Colorectum,7.77,8.16,0.9522058823529411
+Mali,"Lip, oral cavity",1.65,2.77,0.595667870036101
+Mali,Liver and intrahepatic bile ducts,7.57,3.69,2.051490514905149
+Mali,Non-Hodgkin lymphoma,2.33,1.45,1.606896551724138
+Mali,Pancreas,2.59,2.17,1.1935483870967742
+Mali,Stomach,12.41,8.88,1.3975225225225225
+Mali,"Trachea, bronchus and lung",5.45,2.59,2.1042471042471043
+Malta,Colorectum,28.47,21.42,1.3291316526610644
+Mauritius,Colorectum,18.28,13.81,1.3236784938450399
+Morocco,Bladder,6.6,0.97,6.804123711340206
+Morocco,"Brain, central nervous system",2.64,2.17,1.2165898617511521
+Morocco,Colorectum,9.76,9.16,1.0655021834061136
+Morocco,Gallbladder,0.51,0.95,0.5368421052631579
+Morocco,Hodgkin lymphoma,1.74,1.42,1.2253521126760565
+Morocco,Kidney,1.64,1.09,1.5045871559633026
+Morocco,Leukaemia,3.08,2.34,1.3162393162393164
+Morocco,"Lip, oral cavity",1.27,0.99,1.2828282828282829
+Morocco,Liver and intrahepatic bile ducts,1.26,1.28,0.984375
+Morocco,Multiple myeloma,1.71,1.47,1.163265306122449
+Morocco,Nasopharynx,2.08,1.1,1.8909090909090909
+Morocco,Non-Hodgkin lymphoma,4.19,3.46,1.2109826589595376
+Morocco,Oesophagus,0.72,0.62,1.161290322580645
+Morocco,Pancreas,3.19,2.04,1.5637254901960784
+Morocco,Stomach,3.96,2.78,1.4244604316546763
+Morocco,Thyroid,2.4,12.79,0.18764659890539484
+Morocco,"Trachea, bronchus and lung",25.6,3.52,7.272727272727273
+Mozambique,Bladder,4.65,4.14,1.1231884057971016
+Mozambique,Colorectum,2.87,3.06,0.9379084967320261
+Mozambique,Kaposi sarcoma,23.26,9.64,2.412863070539419
+Mozambique,Leukaemia,1.36,1.78,0.7640449438202248
+Mozambique,"Lip, oral cavity",1.67,0.94,1.7765957446808511
+Mozambique,Liver and intrahepatic bile ducts,10.48,6.3,1.6634920634920636
+Mozambique,Non-Hodgkin lymphoma,4.25,3.57,1.1904761904761905
+Mozambique,Oesophagus,11.33,9.96,1.1375502008032128
+Mozambique,"Trachea, bronchus and lung",2.41,1.15,2.095652173913044
+Myanmar,Bladder,3.65,1.42,2.5704225352112675
+Myanmar,"Brain, central nervous system",1.58,1.52,1.0394736842105263
+Myanmar,Colorectum,10.16,7.0,1.4514285714285715
+Myanmar,Hypopharynx,2.44,0.55,4.436363636363636
+Myanmar,Kidney,1.55,0.54,2.8703703703703702
+Myanmar,Larynx,8.13,2.24,3.6294642857142856
+Myanmar,Leukaemia,4.09,3.77,1.0848806366047745
+Myanmar,"Lip, oral cavity",9.81,2.86,3.4300699300699304
+Myanmar,Liver and intrahepatic bile ducts,21.33,8.65,2.465895953757225
+Myanmar,Nasopharynx,0.71,0.6,1.1833333333333333
+Myanmar,Non-Hodgkin lymphoma,3.5,2.13,1.643192488262911
+Myanmar,Oesophagus,7.79,2.56,3.04296875
+Myanmar,Oropharynx,1.76,0.67,2.626865671641791
+Myanmar,Pancreas,1.33,1.27,1.0472440944881891
+Myanmar,Stomach,13.49,8.86,1.5225733634311513
+Myanmar,Thyroid,0.39,1.09,0.35779816513761464
+Myanmar,"Trachea, bronchus and lung",28.33,13.33,2.125281320330082
+Namibia,Kaposi sarcoma,20.63,6.92,2.98121387283237
+New Zealand,Bladder,6.89,2.11,3.265402843601896
+New Zealand,"Brain, central nervous system",6.39,4.37,1.4622425629290616
+New Zealand,Colorectum,40.29,32.39,1.2439024390243902
+New Zealand,Kidney,10.15,5.18,1.9594594594594597
+New Zealand,Leukaemia,12.73,6.98,1.82378223495702
+New Zealand,"Lip, oral cavity",6.02,2.63,2.288973384030418
+New Zealand,Liver and intrahepatic bile ducts,6.83,2.27,3.0088105726872247
+New Zealand,Melanoma of skin,34.64,24.25,1.4284536082474226
+New Zealand,Multiple myeloma,5.69,3.5,1.625714285714286
+New Zealand,Non-Hodgkin lymphoma,13.56,9.3,1.4580645161290322
+New Zealand,Oesophagus,4.71,1.83,2.5737704918032787
+New Zealand,Pancreas,7.78,5.85,1.32991452991453
+New Zealand,Stomach,6.69,3.08,2.1720779220779223
+New Zealand,Thyroid,3.2,7.82,0.4092071611253197
+New Zealand,"Trachea, bronchus and lung",29.2,22.36,1.3059033989266546
+Norway,Bladder,19.5,5.44,3.5845588235294117
+Norway,"Brain, central nervous system",7.43,5.79,1.2832469775474957
+Norway,Colorectum,42.5,37.06,1.146788990825688
+Norway,Kidney,12.67,6.06,2.0907590759075907
+Norway,Leukaemia,10.66,7.15,1.490909090909091
+Norway,"Lip, oral cavity",5.09,2.81,1.8113879003558717
+Norway,Liver and intrahepatic bile ducts,4.76,2.55,1.8666666666666667
+Norway,Melanoma of skin,26.07,27.32,0.9542459736456809
+Norway,Multiple myeloma,5.46,3.76,1.452127659574468
+Norway,Non-Hodgkin lymphoma,12.67,9.26,1.3682505399568035
+Norway,Pancreas,8.73,7.14,1.2226890756302522
+Norway,Stomach,4.7,2.9,1.620689655172414
+Norway,Thyroid,4.02,10.27,0.3914313534566699
+Norway,"Trachea, bronchus and lung",26.87,26.75,1.0044859813084113
+Oman,Colorectum,14.55,11.0,1.3227272727272728
+Oman,Thyroid,3.44,15.67,0.21952776005105296
+Peru,Bladder,4.56,1.69,2.698224852071006
+Peru,"Brain, central nervous system",4.55,4.17,1.0911270983213428
+Peru,Colorectum,11.67,12.88,0.906055900621118
+Peru,Gallbladder,1.5,5.39,0.2782931354359926
+Peru,Hodgkin lymphoma,1.48,1.17,1.2649572649572651
+Peru,Kidney,6.17,3.71,1.6630727762803235
+Peru,Leukaemia,8.78,7.43,1.1816958277254375
+Peru,"Lip, oral cavity",2.57,2.63,0.9771863117870723
+Peru,Liver and intrahepatic bile ducts,5.82,5.94,0.9797979797979798
+Peru,Melanoma of skin,4.36,4.84,0.9008264462809918
+Peru,Multiple myeloma,3.34,1.53,2.183006535947712
+Peru,Non-Hodgkin lymphoma,10.24,9.4,1.0893617021276596
+Peru,Oesophagus,1.28,0.61,2.098360655737705
+Peru,Oropharynx,0.7,0.55,1.2727272727272725
+Peru,Pancreas,4.34,4.4,0.9863636363636362
+Peru,Salivary glands,0.96,0.63,1.5238095238095237
+Peru,Stomach,16.55,13.51,1.225018504811251
+Peru,Thyroid,2.73,13.12,0.20807926829268295
+Peru,"Trachea, bronchus and lung",8.74,8.62,1.0139211136890953
+Philippines,Bladder,2.57,1.07,2.401869158878504
+Philippines,"Brain, central nervous system",2.11,1.67,1.2634730538922156
+Philippines,Colorectum,22.12,14.64,1.510928961748634
+Philippines,Hodgkin lymphoma,0.46,0.49,0.9387755102040817
+Philippines,Kidney,3.49,1.62,2.154320987654321
+Philippines,Larynx,3.08,0.3,10.266666666666667
+Philippines,Leukaemia,4.96,4.33,1.1454965357967668
+Philippines,"Lip, oral cavity",2.01,1.3,1.546153846153846
+Philippines,Liver and intrahepatic bile ducts,13.9,4.84,2.8719008264462813
+Philippines,Melanoma of skin,0.41,0.3,1.3666666666666667
+Philippines,Multiple myeloma,0.77,0.81,0.9506172839506173
+Philippines,Nasopharynx,3.41,1.19,2.865546218487395
+Philippines,Non-Hodgkin lymphoma,4.09,2.97,1.377104377104377
+Philippines,Oesophagus,1.86,0.34,5.470588235294118
+Philippines,Oropharynx,0.74,0.22,3.3636363636363638
+Philippines,Pancreas,3.85,3.68,1.046195652173913
+Philippines,Salivary glands,0.53,0.54,0.9814814814814815
+Philippines,Stomach,3.55,2.3,1.5434782608695652
+Philippines,Thyroid,2.97,11.08,0.2680505415162455
+Philippines,"Trachea, bronchus and lung",24.36,10.09,2.4142715559960357
+Poland,Bladder,19.93,5.15,3.869902912621359
+Poland,"Brain, central nervous system",6.9,5.28,1.3068181818181819
+Poland,Colorectum,38.85,22.4,1.7343750000000002
+Poland,Gallbladder,0.79,1.4,0.5642857142857144
+Poland,Hodgkin lymphoma,2.36,1.79,1.318435754189944
+Poland,Hypopharynx,2.19,0.3,7.3
+Poland,Kidney,9.85,5.31,1.8549905838041432
+Poland,Larynx,7.1,0.96,7.395833333333333
+Poland,Leukaemia,9.29,5.51,1.6860254083484572
+Poland,"Lip, oral cavity",6.13,2.02,3.0346534653465347
+Poland,Liver and intrahepatic bile ducts,4.16,2.12,1.9622641509433962
+Poland,Melanoma of skin,4.87,4.25,1.1458823529411766
+Poland,Mesothelioma,0.77,0.31,2.4838709677419355
+Poland,Multiple myeloma,3.05,2.52,1.2103174603174602
+Poland,Non-Hodgkin lymphoma,7.24,4.61,1.5704989154013014
+Poland,Oesophagus,4.6,0.85,5.411764705882352
+Poland,Oropharynx,3.13,0.91,3.4395604395604393
+Poland,Pancreas,8.12,5.76,1.409722222222222
+Poland,Salivary glands,0.9,0.71,1.267605633802817
+Poland,Stomach,12.77,4.99,2.559118236472946
+Poland,Thyroid,1.7,7.53,0.22576361221779548
+Poland,"Trachea, bronchus and lung",52.52,24.14,2.175642087821044
+Portugal,Bladder,19.79,4.92,4.022357723577236
+Portugal,"Brain, central nervous system",7.28,5.41,1.3456561922365988
+Portugal,Colorectum,53.14,27.37,1.9415418341249542
+Portugal,Hodgkin lymphoma,3.77,2.53,1.4901185770750989
+Portugal,Kidney,9.86,5.26,1.8745247148288973
+Portugal,Leukaemia,8.92,6.07,1.4695222405271828
+Portugal,"Lip, oral cavity",9.18,2.01,4.567164179104478
+Portugal,Liver and intrahepatic bile ducts,9.93,2.23,4.452914798206278
+Portugal,Melanoma of skin,6.08,6.23,0.9759229534510433
+Portugal,Multiple myeloma,4.22,2.33,1.8111587982832615
+Portugal,Non-Hodgkin lymphoma,14.54,12.15,1.196707818930041
+Portugal,Oesophagus,6.0,0.54,11.11111111111111
+Portugal,Pancreas,9.61,5.06,1.899209486166008
+Portugal,Stomach,21.1,9.28,2.2737068965517246
+Portugal,Thyroid,4.02,14.82,0.2712550607287449
+Portugal,"Trachea, bronchus and lung",37.41,13.5,2.771111111111111
+Puerto Rico,Bladder,8.95,2.29,3.9082969432314405
+Puerto Rico,Colorectum,35.49,24.04,1.476289517470882
+Puerto Rico,Kidney,8.68,4.69,1.8507462686567162
+Puerto Rico,Leukaemia,10.63,6.87,1.547307132459971
+Puerto Rico,Liver and intrahepatic bile ducts,9.3,2.57,3.618677042801557
+Puerto Rico,Multiple myeloma,4.39,3.55,1.236619718309859
+Puerto Rico,Non-Hodgkin lymphoma,12.77,8.22,1.5535279805352797
+Puerto Rico,Pancreas,6.42,4.27,1.503512880562061
+Puerto Rico,Stomach,3.4,3.77,0.9018567639257294
+Puerto Rico,Thyroid,9.73,34.65,0.28080808080808084
+Puerto Rico,"Trachea, bronchus and lung",13.16,7.03,1.871977240398293
+Qatar,Colorectum,23.03,19.26,1.195742471443406
+Russian Federation,Bladder,14.8,2.36,6.271186440677967
+Russian Federation,"Brain, central nervous system",5.01,3.98,1.258793969849246
+Russian Federation,Colorectum,36.31,25.67,1.4144916244643553
+Russian Federation,Gallbladder,0.42,0.79,0.5316455696202531
+Russian Federation,Hodgkin lymphoma,1.87,1.78,1.050561797752809
+Russian Federation,Hypopharynx,2.64,0.19,13.894736842105264
+Russian Federation,Kaposi sarcoma,0.3,0.11,2.727272727272727
+Russian Federation,Kidney,16.14,8.22,1.9635036496350364
+Russian Federation,Larynx,7.74,0.36,21.5
+Russian Federation,Leukaemia,6.91,6.25,1.1056
+Russian Federation,"Lip, oral cavity",7.9,1.89,4.17989417989418
+Russian Federation,Liver and intrahepatic bile ducts,5.97,2.59,2.305019305019305
+Russian Federation,Melanoma of skin,4.68,5.38,0.8698884758364311
+Russian Federation,Mesothelioma,0.34,0.24,1.4166666666666667
+Russian Federation,Multiple myeloma,1.66,1.65,1.006060606060606
+Russian Federation,Nasopharynx,0.38,0.11,3.4545454545454546
+Russian Federation,Non-Hodgkin lymphoma,5.16,4.37,1.1807780320366132
+Russian Federation,Oesophagus,8.48,1.39,6.100719424460433
+Russian Federation,Oropharynx,3.39,0.51,6.647058823529412
+Russian Federation,Pancreas,9.39,6.1,1.5393442622950821
+Russian Federation,Salivary glands,0.71,0.48,1.4791666666666667
+Russian Federation,Stomach,20.86,10.5,1.9866666666666666
+Russian Federation,Thyroid,2.04,8.45,0.2414201183431953
+Russian Federation,"Trachea, bronchus and lung",49.67,8.09,6.139678615574784
+Rwanda,"Brain, central nervous system",3.17,3.26,0.9723926380368099
+Rwanda,Colorectum,11.17,10.1,1.105940594059406
+Rwanda,Leukaemia,4.72,5.69,0.8295254833040421
+Rwanda,Liver and intrahepatic bile ducts,10.89,7.25,1.5020689655172415
+Rwanda,Non-Hodgkin lymphoma,4.63,3.54,1.307909604519774
+Rwanda,Stomach,10.69,10.4,1.0278846153846153
+Rwanda,"Trachea, bronchus and lung",5.35,4.76,1.1239495798319328
+Saudi Arabia,"Brain, central nervous system",3.14,2.29,1.3711790393013101
+Saudi Arabia,Colorectum,16.79,11.7,1.435042735042735
+Saudi Arabia,Gallbladder,1.33,1.29,1.0310077519379846
+Saudi Arabia,Hodgkin lymphoma,2.53,1.56,1.6217948717948716
+Saudi Arabia,Kidney,4.05,1.86,2.1774193548387095
+Saudi Arabia,Leukaemia,4.39,3.1,1.4161290322580644
+Saudi Arabia,"Lip, oral cavity",1.94,1.4,1.3857142857142857
+Saudi Arabia,Liver and intrahepatic bile ducts,5.16,2.47,2.089068825910931
+Saudi Arabia,Non-Hodgkin lymphoma,5.53,3.94,1.4035532994923858
+Saudi Arabia,Pancreas,3.41,2.01,1.6965174129353235
+Saudi Arabia,Stomach,2.91,1.61,1.8074534161490683
+Saudi Arabia,Thyroid,3.58,9.96,0.35943775100401604
+Saudi Arabia,"Trachea, bronchus and lung",5.79,2.19,2.643835616438356
+Singapore,Bladder,6.64,2.73,2.432234432234432
+Singapore,"Brain, central nervous system",3.77,3.17,1.1892744479495267
+Singapore,Colorectum,34.4,25.81,1.3328167376985665
+Singapore,Leukaemia,5.83,3.9,1.494871794871795
+Singapore,Liver and intrahepatic bile ducts,14.34,4.04,3.5495049504950495
+Singapore,Non-Hodgkin lymphoma,9.88,6.64,1.487951807228916
+Singapore,Pancreas,7.5,5.57,1.3464991023339317
+Singapore,Stomach,7.92,4.12,1.9223300970873787
+Singapore,Thyroid,3.68,11.54,0.31889081455805895
+Singapore,"Trachea, bronchus and lung",24.37,13.21,1.8448145344436033
+Slovakia,Bladder,19.2,4.55,4.21978021978022
+Slovakia,"Brain, central nervous system",6.69,5.03,1.3300198807157058
+Slovakia,Colorectum,50.22,26.82,1.87248322147651
+Slovakia,Kidney,14.42,6.46,2.2321981424148607
+Slovakia,Leukaemia,9.22,5.5,1.6763636363636365
+Slovakia,"Lip, oral cavity",9.42,2.04,4.617647058823529
+Slovakia,Liver and intrahepatic bile ducts,6.84,2.47,2.769230769230769
+Slovakia,Melanoma of skin,10.88,8.3,1.310843373493976
+Slovakia,Multiple myeloma,3.42,2.77,1.2346570397111913
+Slovakia,Non-Hodgkin lymphoma,7.29,5.61,1.299465240641711
+Slovakia,Pancreas,11.02,6.89,1.5994194484760522
+Slovakia,Stomach,10.64,4.71,2.259023354564756
+Slovakia,"Trachea, bronchus and lung",35.56,12.59,2.8244638602065133
+Slovenia,Bladder,19.33,6.42,3.010903426791277
+Slovenia,Colorectum,39.19,18.88,2.075741525423729
+Slovenia,Kidney,12.85,4.74,2.7109704641350207
+Slovenia,Leukaemia,10.06,7.77,1.294723294723295
+Slovenia,Liver and intrahepatic bile ducts,9.41,3.81,2.4698162729658795
+Slovenia,Melanoma of skin,17.04,16.97,1.0041249263406011
+Slovenia,Non-Hodgkin lymphoma,11.84,8.39,1.4112038140643621
+Slovenia,Pancreas,10.23,7.22,1.4168975069252079
+Slovenia,Stomach,10.09,4.97,2.0301810865191148
+Slovenia,"Trachea, bronchus and lung",42.67,26.06,1.6373752877973908
+Spain,Bladder,31.81,5.91,5.382402707275803
+Spain,"Brain, central nervous system",5.8,4.73,1.2262156448202959
+Spain,Colorectum,41.97,25.0,1.6787999999999998
+Spain,Gallbladder,0.42,0.64,0.65625
+Spain,Hodgkin lymphoma,2.58,2.41,1.070539419087137
+Spain,Kidney,11.35,4.4,2.579545454545454
+Spain,Larynx,5.54,0.64,8.65625
+Spain,Leukaemia,7.38,5.15,1.433009708737864
+Spain,"Lip, oral cavity",5.51,2.47,2.2307692307692304
+Spain,Liver and intrahepatic bile ducts,9.66,2.33,4.145922746781116
+Spain,Melanoma of skin,7.06,6.82,1.035190615835777
+Spain,Mesothelioma,0.6,0.21,2.857142857142857
+Spain,Multiple myeloma,2.7,2.11,1.2796208530805688
+Spain,Nasopharynx,1.03,0.3,3.4333333333333336
+Spain,Non-Hodgkin lymphoma,10.91,7.62,1.431758530183727
+Spain,Oesophagus,3.67,0.59,6.220338983050848
+Spain,Oropharynx,2.03,0.6,3.3833333333333333
+Spain,Pancreas,8.29,5.9,1.4050847457627116
+Spain,Salivary glands,0.69,0.55,1.2545454545454544
+Spain,Stomach,7.87,4.14,1.9009661835748795
+Spain,Thyroid,3.27,10.65,0.30704225352112674
+Spain,"Trachea, bronchus and lung",36.11,15.04,2.40093085106383
+Sri Lanka,Bladder,6.0,1.15,5.217391304347826
+Sri Lanka,"Brain, central nervous system",2.91,2.1,1.3857142857142857
+Sri Lanka,Colorectum,11.94,10.19,1.1717369970559373
+Sri Lanka,Hodgkin lymphoma,1.34,0.84,1.5952380952380953
+Sri Lanka,Kidney,3.46,1.31,2.6412213740458013
+Sri Lanka,Larynx,4.84,0.59,8.203389830508474
+Sri Lanka,Leukaemia,8.79,6.26,1.4041533546325877
+Sri Lanka,"Lip, oral cavity",12.56,3.31,3.794561933534743
+Sri Lanka,Liver and intrahepatic bile ducts,5.9,2.05,2.878048780487805
+Sri Lanka,Multiple myeloma,2.86,1.94,1.4742268041237112
+Sri Lanka,Non-Hodgkin lymphoma,4.65,2.84,1.637323943661972
+Sri Lanka,Oesophagus,6.46,2.82,2.290780141843972
+Sri Lanka,Pancreas,1.94,1.53,1.2679738562091503
+Sri Lanka,Stomach,4.72,1.39,3.3956834532374103
+Sri Lanka,Thyroid,3.3,10.81,0.30527289546716
+Sri Lanka,"Trachea, bronchus and lung",15.29,4.78,3.1987447698744766
+Sweden,Bladder,17.16,5.43,3.1602209944751385
+Sweden,"Brain, central nervous system",6.65,4.74,1.4029535864978904
+Sweden,Colorectum,32.28,26.73,1.207631874298541
+Sweden,Hodgkin lymphoma,2.13,1.84,1.1576086956521738
+Sweden,Kidney,8.74,4.56,1.916666666666667
+Sweden,Leukaemia,9.39,5.56,1.6888489208633095
+Sweden,"Lip, oral cavity",4.41,2.89,1.5259515570934257
+Sweden,Liver and intrahepatic bile ducts,5.6,2.41,2.3236514522821574
+Sweden,Melanoma of skin,23.61,24.24,0.9740099009900991
+Sweden,Multiple myeloma,4.18,2.61,1.6015325670498084
+Sweden,Non-Hodgkin lymphoma,11.22,7.64,1.468586387434555
+Sweden,Oesophagus,3.63,1.14,3.18421052631579
+Sweden,Pancreas,7.95,7.32,1.0860655737704918
+Sweden,Stomach,4.23,3.33,1.2702702702702704
+Sweden,Thyroid,2.58,8.39,0.3075089392133492
+Sweden,"Trachea, bronchus and lung",14.75,17.87,0.825405707890319
+Switzerland,Bladder,17.04,6.39,2.6666666666666665
+Switzerland,"Brain, central nervous system",7.11,4.86,1.462962962962963
+Switzerland,Colorectum,28.26,22.18,1.2741208295761948
+Switzerland,Hodgkin lymphoma,3.53,2.56,1.37890625
+Switzerland,Kidney,9.42,4.24,2.221698113207547
+Switzerland,Leukaemia,9.85,6.09,1.6174055829228242
+Switzerland,"Lip, oral cavity",5.46,2.89,1.889273356401384
+Switzerland,Liver and intrahepatic bile ducts,7.35,2.28,3.223684210526316
+Switzerland,Melanoma of skin,18.09,15.57,1.1618497109826589
+Switzerland,Multiple myeloma,3.91,2.23,1.7533632286995517
+Switzerland,Non-Hodgkin lymphoma,13.78,8.72,1.580275229357798
+Switzerland,Oesophagus,4.51,1.36,3.316176470588235
+Switzerland,Pancreas,9.64,8.15,1.1828220858895706
+Switzerland,Stomach,7.39,3.31,2.2326283987915407
+Switzerland,Thyroid,3.37,10.17,0.3313667649950836
+Switzerland,"Trachea, bronchus and lung",27.55,20.37,1.3524791359842905
+"Tanzania, United Republic of",Bladder,2.28,1.42,1.6056338028169013
+"Tanzania, United Republic of","Brain, central nervous system",0.5,0.56,0.8928571428571428
+"Tanzania, United Republic of",Colorectum,5.49,5.47,1.003656307129799
+"Tanzania, United Republic of",Hodgkin lymphoma,0.51,0.38,1.3421052631578947
+"Tanzania, United Republic of",Hypopharynx,0.98,0.56,1.7499999999999998
+"Tanzania, United Republic of",Kaposi sarcoma,2.08,1.07,1.9439252336448598
+"Tanzania, United Republic of",Kidney,0.58,0.62,0.9354838709677419
+"Tanzania, United Republic of",Leukaemia,1.43,1.28,1.1171875
+"Tanzania, United Republic of","Lip, oral cavity",1.59,1.19,1.3361344537815127
+"Tanzania, United Republic of",Liver and intrahepatic bile ducts,4.3,2.3,1.8695652173913044
+"Tanzania, United Republic of",Nasopharynx,1.13,0.54,2.092592592592592
+"Tanzania, United Republic of",Non-Hodgkin lymphoma,1.9,1.41,1.3475177304964538
+"Tanzania, United Republic of",Oesophagus,12.58,5.36,2.3470149253731343
+"Tanzania, United Republic of",Pancreas,1.32,1.03,1.2815533980582525
+"Tanzania, United Republic of",Stomach,4.75,3.03,1.5676567656765679
+"Tanzania, United Republic of","Trachea, bronchus and lung",2.06,1.44,1.4305555555555556
+Thailand,Bladder,4.62,1.31,3.5267175572519083
+Thailand,"Brain, central nervous system",2.81,2.42,1.1611570247933884
+Thailand,Colorectum,18.52,13.06,1.4180704441041347
+Thailand,Gallbladder,0.86,0.97,0.8865979381443299
+Thailand,Hodgkin lymphoma,0.49,0.41,1.1951219512195121
+Thailand,Kidney,2.02,0.9,2.2444444444444445
+Thailand,Larynx,2.45,0.19,12.894736842105264
+Thailand,Leukaemia,5.28,4.32,1.222222222222222
+Thailand,"Lip, oral cavity",4.56,2.82,1.6170212765957446
+Thailand,Liver and intrahepatic bile ducts,30.49,11.01,2.7693006357856493
+Thailand,Melanoma of skin,0.41,0.45,0.911111111111111
+Thailand,Multiple myeloma,1.18,0.93,1.268817204301075
+Thailand,Nasopharynx,3.28,1.08,3.0370370370370368
+Thailand,Non-Hodgkin lymphoma,6.14,4.59,1.3376906318082789
+Thailand,Oesophagus,3.6,0.45,8.0
+Thailand,Oropharynx,1.35,0.25,5.4
+Thailand,Pancreas,2.33,1.79,1.3016759776536313
+Thailand,Salivary glands,0.64,0.54,1.1851851851851851
+Thailand,Stomach,3.67,2.79,1.3154121863799282
+Thailand,Thyroid,1.62,5.95,0.27226890756302524
+Thailand,"Trachea, bronchus and lung",24.21,11.4,2.123684210526316
+The Netherlands,Bladder,22.73,7.28,3.1222527472527473
+The Netherlands,"Brain, central nervous system",5.82,3.91,1.4884910485933505
+The Netherlands,Colorectum,46.0,35.24,1.3053348467650396
+The Netherlands,Hodgkin lymphoma,2.67,1.98,1.3484848484848484
+The Netherlands,Kidney,10.17,5.03,2.021868787276342
+The Netherlands,Larynx,2.43,0.67,3.626865671641791
+The Netherlands,Leukaemia,10.09,7.47,1.3507362784471217
+The Netherlands,"Lip, oral cavity",4.53,2.88,1.5729166666666667
+The Netherlands,Liver and intrahepatic bile ducts,4.51,2.16,2.087962962962963
+The Netherlands,Melanoma of skin,21.84,24.13,0.9050973891421468
+The Netherlands,Multiple myeloma,4.31,2.65,1.6264150943396225
+The Netherlands,Non-Hodgkin lymphoma,13.46,8.66,1.5542725173210163
+The Netherlands,Oesophagus,9.87,2.93,3.3686006825938564
+The Netherlands,Oropharynx,1.56,0.66,2.3636363636363638
+The Netherlands,Pancreas,8.62,7.8,1.105128205128205
+The Netherlands,Stomach,5.25,3.01,1.7441860465116281
+The Netherlands,Thyroid,2.01,5.11,0.39334637964774943
+The Netherlands,"Trachea, bronchus and lung",34.25,33.33,1.0276027602760276
+Trinidad and Tobago,Colorectum,20.16,16.19,1.2452130945027795
+Tunisia,Bladder,16.42,1.81,9.071823204419891
+Tunisia,"Brain, central nervous system",2.68,1.98,1.3535353535353536
+Tunisia,Colorectum,12.56,10.57,1.1882686849574267
+Tunisia,Hodgkin lymphoma,2.41,1.74,1.385057471264368
+Tunisia,Kidney,2.11,1.57,1.3439490445859872
+Tunisia,Leukaemia,3.43,2.42,1.4173553719008265
+Tunisia,Non-Hodgkin lymphoma,5.44,3.42,1.5906432748538013
+Tunisia,Pancreas,3.0,1.79,1.675977653631285
+Tunisia,Stomach,5.13,2.96,1.7331081081081081
+Tunisia,"Trachea, bronchus and lung",24.91,2.18,11.426605504587155
+Türkiye,Bladder,21.62,2.75,7.861818181818182
+Türkiye,"Brain, central nervous system",5.79,4.32,1.3402777777777777
+Türkiye,Colorectum,22.65,13.77,1.644880174291939
+Türkiye,Gallbladder,0.54,0.79,0.6835443037974683
+Türkiye,Hodgkin lymphoma,2.18,1.37,1.5912408759124088
+Türkiye,Kaposi sarcoma,0.75,0.29,2.586206896551724
+Türkiye,Kidney,7.09,3.67,1.9318801089918256
+Türkiye,Larynx,6.55,0.4,16.375
+Türkiye,Leukaemia,7.73,5.73,1.3490401396160558
+Türkiye,"Lip, oral cavity",2.54,1.21,2.0991735537190084
+Türkiye,Liver and intrahepatic bile ducts,4.79,1.69,2.834319526627219
+Türkiye,Melanoma of skin,1.69,1.31,1.2900763358778624
+Türkiye,Mesothelioma,0.86,0.55,1.5636363636363635
+Türkiye,Multiple myeloma,2.95,2.24,1.3169642857142856
+Türkiye,Nasopharynx,1.4,0.44,3.1818181818181817
+Türkiye,Non-Hodgkin lymphoma,7.73,5.32,1.4530075187969924
+Türkiye,Oesophagus,2.25,1.36,1.6544117647058822
+Türkiye,Pancreas,6.34,3.9,1.6256410256410256
+Türkiye,Salivary glands,0.59,0.44,1.3409090909090908
+Türkiye,Stomach,15.36,6.89,2.2293178519593613
+Türkiye,Thyroid,6.98,27.6,0.2528985507246377
+Türkiye,"Trachea, bronchus and lung",58.42,9.06,6.44812362030905
+Uganda,"Brain, central nervous system",1.15,0.81,1.419753086419753
+Uganda,Colorectum,8.28,8.91,0.9292929292929292
+Uganda,Hodgkin lymphoma,1.19,0.97,1.2268041237113403
+Uganda,Kaposi sarcoma,6.19,3.18,1.9465408805031448
+Uganda,Kidney,0.87,1.09,0.7981651376146789
+Uganda,Leukaemia,2.79,2.95,0.9457627118644067
+Uganda,"Lip, oral cavity",2.47,1.28,1.9296875000000002
+Uganda,Liver and intrahepatic bile ducts,6.88,6.39,1.0766823161189358
+Uganda,Multiple myeloma,1.74,1.72,1.0116279069767442
+Uganda,Non-Hodgkin lymphoma,4.61,4.79,0.9624217118997913
+Uganda,Oesophagus,13.15,9.26,1.420086393088553
+Uganda,Pancreas,2.03,1.98,1.025252525252525
+Uganda,Stomach,5.52,3.71,1.4878706199460916
+Uganda,"Trachea, bronchus and lung",2.75,2.87,0.9581881533101045
+Ukraine,Bladder,13.62,1.84,7.402173913043478
+Ukraine,"Brain, central nervous system",4.97,3.88,1.2809278350515463
+Ukraine,Colorectum,34.38,21.14,1.6263008514664146
+Ukraine,Gallbladder,0.38,0.74,0.5135135135135135
+Ukraine,Hodgkin lymphoma,2.18,2.52,0.8650793650793651
+Ukraine,Kidney,12.74,6.56,1.9420731707317074
+Ukraine,Larynx,7.52,0.28,26.857142857142854
+Ukraine,Leukaemia,8.22,5.17,1.5899419729206965
+Ukraine,"Lip, oral cavity",8.36,1.23,6.796747967479674
+Ukraine,Liver and intrahepatic bile ducts,3.56,1.53,2.326797385620915
+Ukraine,Melanoma of skin,6.74,6.35,1.0614173228346457
+Ukraine,Multiple myeloma,1.47,1.23,1.1951219512195121
+Ukraine,Non-Hodgkin lymphoma,5.62,3.46,1.624277456647399
+Ukraine,Oesophagus,7.52,0.45,16.71111111111111
+Ukraine,Oropharynx,4.12,0.64,6.4375
+Ukraine,Pancreas,9.29,4.6,2.019565217391304
+Ukraine,Salivary glands,0.96,0.49,1.9591836734693877
+Ukraine,Stomach,16.32,6.37,2.562009419152276
+Ukraine,Thyroid,2.55,13.67,0.18653986832479882
+Ukraine,"Trachea, bronchus and lung",41.71,6.77,6.161004431314624
+United Arab Emirates,Colorectum,20.82,15.75,1.321904761904762
+United Arab Emirates,Leukaemia,6.82,5.74,1.1881533101045296
+United Arab Emirates,Non-Hodgkin lymphoma,6.3,5.56,1.1330935251798562
+United Arab Emirates,Thyroid,2.81,13.85,0.20288808664259927
+United Arab Emirates,"Trachea, bronchus and lung",14.06,5.01,2.8063872255489026
+United Kingdom,Bladder,11.13,3.64,3.057692307692308
+United Kingdom,"Brain, central nervous system",6.56,4.58,1.4323144104803491
+United Kingdom,Colorectum,33.85,27.9,1.21326164874552
+United Kingdom,Gallbladder,0.41,1.17,0.3504273504273504
+United Kingdom,Hodgkin lymphoma,3.17,2.45,1.2938775510204081
+United Kingdom,Hypopharynx,1.08,0.26,4.153846153846154
+United Kingdom,Kidney,16.33,7.09,2.3032440056417487
+United Kingdom,Larynx,3.2,0.7,4.571428571428572
+United Kingdom,Leukaemia,9.7,6.4,1.5156249999999998
+United Kingdom,"Lip, oral cavity",6.18,2.99,2.0668896321070234
+United Kingdom,Liver and intrahepatic bile ducts,6.24,3.4,1.835294117647059
+United Kingdom,Melanoma of skin,16.55,16.4,1.0091463414634148
+United Kingdom,Mesothelioma,2.02,0.5,4.04
+United Kingdom,Multiple myeloma,5.0,3.16,1.5822784810126582
+United Kingdom,Non-Hodgkin lymphoma,14.96,9.51,1.5730809674027342
+United Kingdom,Oesophagus,9.14,2.79,3.2759856630824373
+United Kingdom,Oropharynx,3.42,1.04,3.2884615384615383
+United Kingdom,Pancreas,7.68,6.02,1.275747508305648
+United Kingdom,Salivary glands,0.63,0.54,1.1666666666666665
+United Kingdom,Stomach,5.1,2.62,1.946564885496183
+United Kingdom,Thyroid,3.09,8.81,0.35073779795686716
+United Kingdom,"Trachea, bronchus and lung",35.27,28.57,1.2345117255862794
+United States of America,Bladder,17.12,4.66,3.6738197424892705
+United States of America,"Brain, central nervous system",5.79,4.35,1.331034482758621
+United States of America,Colorectum,29.89,24.31,1.2295351707116413
+United States of America,Gallbladder,0.45,0.81,0.5555555555555556
+United States of America,Hodgkin lymphoma,2.37,2.02,1.1732673267326732
+United States of America,Hypopharynx,0.62,0.15,4.133333333333334
+United States of America,Kaposi sarcoma,0.41,0.03,13.666666666666666
+United States of America,Kidney,16.25,8.54,1.902810304449649
+United States of America,Larynx,3.25,0.83,3.91566265060241
+United States of America,Leukaemia,12.71,8.69,1.4626006904487918
+United States of America,"Lip, oral cavity",6.47,2.72,2.378676470588235
+United States of America,Liver and intrahepatic bile ducts,8.32,3.51,2.3703703703703707
+United States of America,Melanoma of skin,17.29,13.72,1.260204081632653
+United States of America,Mesothelioma,0.56,0.23,2.4347826086956523
+United States of America,Multiple myeloma,5.32,3.75,1.4186666666666667
+United States of America,Nasopharynx,0.57,0.23,2.478260869565217
+United States of America,Non-Hodgkin lymphoma,13.1,9.35,1.4010695187165776
+United States of America,Oesophagus,5.15,1.21,4.256198347107438
+United States of America,Oropharynx,4.58,0.79,5.7974683544303796
+United States of America,Pancreas,9.66,7.89,1.2243346007604563
+United States of America,Salivary glands,0.97,0.74,1.3108108108108107
+United States of America,Stomach,5.05,3.14,1.60828025477707
+United States of America,Thyroid,5.43,16.11,0.3370577281191806
+United States of America,"Trachea, bronchus and lung",30.9,28.52,1.0834502103786816
+Uruguay,Bladder,15.37,3.63,4.234159779614325
+Uruguay,"Brain, central nervous system",5.81,4.18,1.3899521531100478
+Uruguay,Colorectum,38.38,27.76,1.3825648414985592
+Uruguay,Kidney,20.5,8.43,2.431791221826809
+Uruguay,Leukaemia,7.04,5.23,1.346080305927342
+Uruguay,Melanoma of skin,5.31,4.26,1.2464788732394365
+Uruguay,Non-Hodgkin lymphoma,10.69,7.81,1.3687580025608195
+Uruguay,Pancreas,12.04,9.53,1.2633788037775446
+Uruguay,Stomach,12.53,5.65,2.2176991150442475
+Uruguay,"Trachea, bronchus and lung",46.06,15.02,3.066577896138482
+Viet Nam,Bladder,3.72,0.82,4.536585365853659
+Viet Nam,"Brain, central nervous system",1.59,1.79,0.888268156424581
+Viet Nam,Colorectum,22.74,14.05,1.6185053380782917
+Viet Nam,Gallbladder,0.25,0.32,0.78125
+Viet Nam,Hypopharynx,3.53,0.16,22.0625
+Viet Nam,Kidney,1.54,0.7,2.2
+Viet Nam,Larynx,3.34,0.15,22.266666666666666
+Viet Nam,Leukaemia,4.08,3.19,1.2789968652037618
+Viet Nam,"Lip, oral cavity",4.25,1.37,3.1021897810218975
+Viet Nam,Liver and intrahepatic bile ducts,19.98,4.73,4.224101479915433
+Viet Nam,Multiple myeloma,0.63,0.55,1.1454545454545453
+Viet Nam,Nasopharynx,4.23,1.35,3.1333333333333333
+Viet Nam,Non-Hodgkin lymphoma,3.01,2.15,1.4
+Viet Nam,Oesophagus,11.06,0.6,18.433333333333334
+Viet Nam,Oropharynx,1.41,0.26,5.4230769230769225
+Viet Nam,Pancreas,2.2,1.28,1.71875
+Viet Nam,Salivary glands,0.56,0.37,1.5135135135135136
+Viet Nam,Stomach,14.24,6.26,2.2747603833865817
+Viet Nam,Thyroid,3.68,16.17,0.22758194186765615
+Viet Nam,"Trachea, bronchus and lung",29.02,9.91,2.9283551967709385
+Zambia,Bladder,3.4,2.35,1.4468085106382977
+Zambia,Colorectum,7.61,7.49,1.0160213618157543
+Zambia,Kaposi sarcoma,12.42,5.44,2.2830882352941173
+Zambia,Leukaemia,1.57,2.0,0.785
+Zambia,Liver and intrahepatic bile ducts,4.5,3.35,1.3432835820895521
+Zambia,Non-Hodgkin lymphoma,3.15,2.26,1.3938053097345133
+Zambia,Oesophagus,6.67,5.45,1.2238532110091742
+Zambia,Stomach,4.08,4.36,0.9357798165137614
+Zambia,"Trachea, bronchus and lung",3.01,2.57,1.171206225680934
+Zimbabwe,Bladder,4.0,2.79,1.4336917562724014
+Zimbabwe,"Brain, central nervous system",3.87,3.43,1.128279883381924
+Zimbabwe,Colorectum,18.56,13.13,1.4135567402894134
+Zimbabwe,Kaposi sarcoma,7.08,2.61,2.71264367816092
+Zimbabwe,Kidney,2.54,1.54,1.6493506493506493
+Zimbabwe,Leukaemia,3.72,2.85,1.305263157894737
+Zimbabwe,Liver and intrahepatic bile ducts,12.13,7.02,1.7279202279202281
+Zimbabwe,Multiple myeloma,5.02,4.08,1.230392156862745
+Zimbabwe,Non-Hodgkin lymphoma,9.67,6.78,1.4262536873156342
+Zimbabwe,Oesophagus,20.35,14.54,1.3995873452544707
+Zimbabwe,Pancreas,5.35,5.2,1.0288461538461537
+Zimbabwe,Stomach,14.43,10.96,1.3166058394160582
+Zimbabwe,"Trachea, bronchus and lung",12.26,7.35,1.6680272108843537

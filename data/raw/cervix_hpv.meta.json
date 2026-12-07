@@ -1,0 +1,42 @@
+{
+ "incidence": {
+  "source_name": "IARC Global Cancer Observatory, Cancer Over Time",
+  "source_page": "https://gco.iarc.who.int/overtime",
+  "api_root": "https://canapi.iarc.who.int/api/overtime/v2/22",
+  "cancer_code": 16,
+  "cancer_label": "Cervix uteri",
+  "sex": "women",
+  "age_bands": {
+   "20-29": [
+    5,
+    6
+   ],
+   "45-59": [
+    10,
+    11,
+    12
+   ]
+  },
+  "countries": {
+   "208": "Denmark",
+   "752": "Sweden",
+   "578": "Norway",
+   "246": "Finland",
+   "36": "Australia"
+  },
+  "note": "rates computed here from the cases and person-years returned by the API",
+  "citation": "Ferlay J, Ervik M, Lam F, et al. Global Cancer Observatory: Cancer Over Time. Lyon, France: International Agency for Research on Cancer. https://gco.iarc.who.int/overtime (accessed 2026-12-07)."
+ },
+ "vaccination": {
+  "source_name": "WHO Global Health Observatory, SDGHPVRECEIVED",
+  "indicator_label": "HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%)",
+  "url": "https://ghoapi.azureedge.net/api/SDGHPVRECEIVED",
+  "series_starts": 2010,
+  "note": "WHO/UNICEF national estimates; the series begins in 2010 and does not record the year each national programme was introduced"
+ },
+ "downloaded_utc": "2026-12-07T11:16:36+00:00",
+ "processed_sha256": {
+  "cervix_incidence_by_age.csv": "3cda8c591a425bb658e9cb1110627572c616e088fb4d6568023fbe5368157b37",
+  "hpv_coverage.csv": "8aa8cc67d81e663c9419f17f30e6c38fe3436a7dc7b227ff6a8279d7814de4d2"
+ }
+}

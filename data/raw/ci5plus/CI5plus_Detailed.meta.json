@@ -1,0 +1,8 @@
+{
+ "source_name": "CI5plus detailed data (IARC), version 2024 1.1",
+ "source_page": "https://ci5.iarc.who.int/ci5plus/download/",
+ "url": "https://gco.iarc.who.int/media/ci5/data/ci5plus/CI5plus_Detailed.zip",
+ "sha256": "caa5731b6616317f562ab717ccfa5c379acd989f12ac9bf901d5dc03a7edcb38",
+ "accessed_utc": "2026-12-07T11:16:43+00:00",
+ "citation": "Ferlay J, Colombet M, Bray F. Cancer Incidence in Five Continents, CI5plus: IARC CancerBase No. 9. Lyon: IARC. https://ci5.iarc.who.int"
+}

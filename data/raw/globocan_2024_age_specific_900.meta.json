@@ -1,0 +1,24 @@
+{
+ "source_name": "IARC Global Cancer Observatory, Cancer Today (GLOBOCAN)",
+ "source_page": "https://gco.iarc.who.int/today",
+ "api_root": "https://canapi.iarc.who.int/api/globocan/v3",
+ "database_year": 2024,
+ "population_code": 900,
+ "population": "World",
+ "cancer_code": 39,
+ "cancer_label": "All cancers excluding non-melanoma skin cancer",
+ "measure": "incidence",
+ "flags": {
+  "group_CRC": 1,
+  "include_nmsc": 1,
+  "include_nmsc_other": 0
+ },
+ "n_requests": 54,
+ "age_band_note": "Bands 0-4..70-74 requested directly; 75-79, 80-84 and 85+ obtained by differencing cumulative spans 14_15, 14_16, 14_17 (exact, additive).",
+ "downloaded_utc": "2026-12-07T11:16:16+00:00",
+ "raw_file": "globocan_2024_age_specific_900.json",
+ "raw_sha256": "78d425b9a21ac971e131b187fbe01f0e390954827f283b3a1b66f3980b1e6c5a",
+ "processed_file": "data/processed/incidence_by_age.csv",
+ "processed_sha256": "6c352aaaf28a806fd6bb8aa0f1badbb5d8aeb91061e0d75edc22dc4b42664e23",
+ "citation": "Ferlay J, Ervik M, Lam F, et al. Global Cancer Observatory: Cancer Today. Lyon, France: International Agency for Research on Cancer. https://gco.iarc.who.int/today (accessed 2026-12-07)."
+}

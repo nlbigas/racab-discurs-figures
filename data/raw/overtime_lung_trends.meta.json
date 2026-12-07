@@ -1,0 +1,25 @@
+{
+ "source_name": "IARC Global Cancer Observatory, Cancer Over Time",
+ "source_page": "https://gco.iarc.who.int/overtime",
+ "api_root": "https://canapi.iarc.who.int/api/overtime/v2/22",
+ "requests": {
+  "incidence": "https://canapi.iarc.who.int/api/overtime/v2/22/data/rate/0/1_2/all/11/",
+  "mortality": "https://canapi.iarc.who.int/api/overtime/v2/22/data/rate/1/1_2/all/11/"
+ },
+ "cancer_code": 11,
+ "cancer_label": "Lung",
+ "rate": "ASR, World standard population, as returned by the API",
+ "measures": [
+  "incidence",
+  "mortality"
+ ],
+ "n_populations": 84,
+ "year_range": [
+  1943,
+  2024
+ ],
+ "coverage_note": "coverage_percent is the share of the national population covered by the contributing registries; it ranges from 0.6 % to 100 % and must be quoted whenever a national trend is read off this table",
+ "downloaded_utc": "2026-12-07T11:16:21+00:00",
+ "processed_sha256": "11de139dd94c67e97f35937dfbbc47c4af30a1392b31284392c193e7160b7ce4",
+ "citation": "Ferlay J, Ervik M, Lam F, et al. Global Cancer Observatory: Cancer Over Time. Lyon, France: International Agency for Research on Cancer. https://gco.iarc.who.int/overtime (accessed 2026-12-07)."
+}

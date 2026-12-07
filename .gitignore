@@ -1,0 +1,20 @@
+# Downloaded data: fetched by the scripts, not redistributed. Provenance records are kept.
+data/raw/*
+!data/raw/*.meta.json
+!data/raw/.gitkeep
+!data/raw/ci5plus/
+data/raw/ci5plus/*
+!data/raw/ci5plus/*.meta.json
+
+# Large intermediate tables, rebuilt by src/prepare_early_onset.py
+data/processed/eo_counts.csv
+data/processed/eo_asr_by_year.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
