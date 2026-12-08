@@ -75,11 +75,15 @@ COUNTRY_CA = {"Sweden": "Suècia", "Tunisia": "Tunísia", "Denmark": "Dinamarca"
               "Costa Rica": "Costa Rica", "Ukraine": "Ucraïna", "Angola": "Angola"}
 
 LABELS = {
-    "panel_a": "Al món: casos per 100.000 persones i any",
-    "panel_b": "Quocient entre la taxa dels homes i la de les dones, país per país",
+    "panel_a": "Taxa al món, en homes i en dones",
+    "panel_b": "Quocient entre homes i dones, país per país",
+    "xlab_a": "Casos per 100.000 persones i any\n(escala logarítmica)",
+    "xlab_b": "Quocient homes / dones\n(escala logarítmica)",
     "men": "homes",
     "women": "dones",
-    "equal": "mateixa taxa",
+    "more_women": "← més en dones",
+    "more_men": "més en homes →",
+    "key_b": "cada punt és un país;  | = mediana",
     "caption": (
         "Càncers que no són propis d'un sexe, ordenats per la diferència entre homes i dones al món; s'hi mostren "
         "{n} dels\nmés freqüents. Taxes estandarditzades per edat (població mundial), estimacions del 2024. A la dreta, "
@@ -119,7 +123,7 @@ def main() -> None:
         RATIO_OUT, index=False)
 
     apply_style()
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.6, 3.9), sharey=True,
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.6, 4.5), sharey=True,
                                  gridspec_kw={"width_ratios": [1.25, 1], "wspace": 0.06})
 
     for y, (cancer, row) in enumerate(shown.iterrows()):
@@ -159,10 +163,15 @@ def main() -> None:
                     xytext=(dx, 0), textcoords="offset points", ha=ha, va="center",
                     fontsize=7, color=COLORS["grey"])
 
+    # ratio = 1: same rate in both sexes; say which side means what
     bx.axvline(1, color=COLORS["ink"], lw=0.7, ls=(0, (4, 3)), zorder=0)
-    bx.annotate(LABELS["equal"], xy=(1, -0.55), xytext=(3, 0),
-                textcoords="offset points", ha="left", va="center",
-                fontsize=7, color=COLORS["grey"])
+    bx.annotate(LABELS["more_women"], xy=(1, -0.55), xytext=(-4, 0),
+                textcoords="offset points", ha="right", va="center", fontsize=7.5, color=WOMEN)
+    bx.annotate(LABELS["more_men"], xy=(1, -0.55), xytext=(4, 0),
+                textcoords="offset points", ha="left", va="center", fontsize=7.5, color=MEN)
+    # key for panel b, in the empty space right of the last row (thyroid sits left of 1)
+    bx.text(1.3, len(shown) - 1, LABELS["key_b"], ha="left", va="center",
+            fontsize=7, color=COLORS["grey"])
 
     ax.set_yticks(range(len(shown)))
     ax.set_yticklabels([CANCER_CA.get(c, c) for c in shown.index], fontsize=8)
@@ -170,15 +179,16 @@ def main() -> None:
     ax.invert_yaxis()
     ax.tick_params(axis="y", length=0)
 
-    for a, xmin, xmax, ticks, title in (
-            (ax, 0.2, 60, [1, 10], LABELS["panel_a"]),
-            (bx, 0.1, 40, [0.1, 1, 10], LABELS["panel_b"])):
+    for a, xmin, xmax, ticks, title, xlab in (
+            (ax, 1, 50, [1, 2, 5, 10, 20, 50], LABELS["panel_a"], LABELS["xlab_a"]),
+            (bx, 0.1, 30, [0.2, 0.5, 1, 2, 5, 10, 20], LABELS["panel_b"], LABELS["xlab_b"])):
         a.set_xscale("log")
         a.set_xlim(xmin, xmax)
         a.set_xticks(ticks)
         a.xaxis.set_major_formatter(mticker.FuncFormatter(ca_num))
         a.xaxis.set_minor_formatter(mticker.NullFormatter())
         a.set_title(title, fontsize=8, loc="left", pad=16)
+        a.set_xlabel(xlab, fontsize=8)
 
     for a, letter in ((ax, "a"), (bx, "b")):
         a.text(0.0, 1.10, letter, transform=a.transAxes, fontsize=10,
