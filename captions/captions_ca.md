@@ -28,7 +28,7 @@ Fitxer: `figures/figure4_lung_denmark.png`
 
 ---
 
-**Figura 5.** Incidència del càncer de coll uterí a Dinamarca en dones de 20 a 29 anys i de 45 a 59 anys, des del 1990, amb la cobertura de vacunació contra el VPH en nenes de 9 a 14 anys al panell inferior. Les bandes grises assenyalen els dos períodes que es comparen. Fonts: IARC, Cancer Over Time; OMS, Global Health Observatory.
+**Figura 5.** Incidència del càncer de coll uterí a Dinamarca en dones de 20 a 29 anys i de 45 a 59 anys, des del 1990, amb la cobertura de vacunació contra el VPH en nenes de 9 a 14 anys al panell inferior. Les bandes grises assenyalen els dos períodes que es comparen. Fonts: panell superior, registre nacional de càncer de Dinamarca a través d'IARC, Cancer Over Time; panell inferior, estimacions nacionals OMS/UNICEF de cobertura de vacunació contra el VPH (OMS, Global Health Observatory).
 
 Fitxer: `figures/figure5_cervix_hpv_denmark.png`
 

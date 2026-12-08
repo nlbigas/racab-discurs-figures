@@ -34,7 +34,7 @@ Requires Python 3.10 or later and an internet connection for the first run.
 | 2 | Cancer incidence by age, world, 2024 | GLOBOCAN 2024 (IARC Cancer Today) | `download_globocan_age.py` → `fig2_incidence_by_age.py` |
 | 3 | Incidence in men and women, and the male:female ratio by country | GLOBOCAN 2024 (IARC Cancer Today) | `download_globocan_countries.py` → `fig3_sex_differences.py` |
 | 4 | Lung cancer incidence in Denmark, 1943–2024, men and women | IARC Cancer Over Time | `download_lung_trends.py` → `fig4_lung_denmark.py` |
-| 5 | Cervical cancer in Danish women aged 20–29 and 45–59, and HPV vaccination coverage | IARC Cancer Over Time; WHO Global Health Observatory | `download_cervix_hpv.py` → `fig5_cervix_hpv_denmark.py` |
+| 5 | Cervical cancer in Danish women aged 20–29 and 45–59 (top), and HPV vaccination coverage (bottom) | Top: IARC Cancer Over Time (Danish national cancer registry). Bottom: WHO/UNICEF coverage estimates, WHO Global Health Observatory | `download_cervix_hpv.py` → `fig5_cervix_hpv_denmark.py` |
 | 6 | Change in colorectal cancer incidence by age group since 1990–94 | IARC CI5plus (2024 v1.1) | `prepare_early_onset.py` → `fig6_7_early_onset_crc.py` |
 | 7 | Colorectal cancer risk by year of birth (age-period-cohort model) | IARC CI5plus (2024 v1.1) | `prepare_early_onset.py` → `fig6_7_early_onset_crc.py` (uses `apc_early_onset.py`) |
 
@@ -50,7 +50,7 @@ Figures 8 and 9 of the discourse are not in this repository because they are ill
 
 **Figure 4 (Cancer Over Time).** This shows age-standardised lung cancer incidence for Denmark, whose national registry covers 100% of the population since 1943, with three-year moving averages.
 
-**Figure 5 (Cancer Over Time + WHO).** Cervical cancer rates for ages 20–29 and 45–59 are computed from registered cases and person-years. HPV vaccination coverage in girls aged 9–14 is the WHO/UNICEF estimate (indicator `SDGHPVRECEIVED`).
+**Figure 5 (two independent sources).** The top panel comes from IARC Cancer Over Time: cervical cancer cases and person-years registered by the Danish national cancer registry (100% population coverage), from which the rates for ages 20–29 and 45–59 are computed. The bottom panel comes from the WHO Global Health Observatory, indicator `SDGHPVRECEIVED`: the WHO/UNICEF national estimates (WUENIC) of the share of girls aged 9–14 who received the HPV vaccine. That series is available from 2010, so it records coverage, not the start of the Danish programme (2009). Both series are downloaded by `src/download_cervix_hpv.py`, and their URLs and checksums are in `data/raw/cervix_hpv.meta.json`.
 
 **Figures 6 and 7 (CI5plus).** These use colorectal cancer (ICD-10 C18–C20) cases and person-years by sex, 5-year age group and year from the CI5plus detailed dataset. The four populations are:
 - Australia: five states with constant coverage since 1983.
